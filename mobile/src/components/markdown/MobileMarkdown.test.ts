@@ -6,7 +6,7 @@ describe('normalizeMobileMarkdownPreviewHtml', () => {
     const normalized = normalizeMobileMarkdownPreviewHtml(`
 <h1 align="center">
   <a href="https://onOrca.dev"><img src="resources/build/icon.png" alt="Orca" width="64" /></a>
-  Orca
+  Uika
 </h1>
 
 <p align="center">

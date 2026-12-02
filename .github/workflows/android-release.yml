@@ -1,7 +1,8 @@
 name: Android Release
 
-# Tag android-v<version> (matching mobile/app.json) builds a release-signed APK and publishes it to GitHub Releases.
-# Pushes to main and manual runs without "publish" only build, so a broken build shows up before a release.
+# Every push to main builds the APK. When mobile/uika-app-version.json names a version that RainS3 does not
+# have yet, the same run signs it, uploads it to RainS3 (what the desktop's download QR and the in-app updater
+# read) and publishes a GitHub Release. Tags android-v<version> and manual runs with "publish" force a release.
 on:
   push:
     branches: [main]
@@ -14,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: 'Publish android-v<version> to GitHub Releases (needs the signing secrets)'
+        description: 'Publish the current version to RainS3 and GitHub Releases even if RainS3 already has it'
         required: false
         default: false
         type: boolean
@@ -39,7 +40,7 @@ jobs:
       run:
         working-directory: mobile
     outputs:
-      publish: ${{ steps.release.outputs.publish_release }}
+      publish: ${{ steps.decide.outputs.publish }}
       version: ${{ steps.release.outputs.version }}
       tag: ${{ steps.release.outputs.tag }}
       apk: ${{ steps.apk.outputs.name }}
@@ -55,9 +56,6 @@ jobs:
       - name: Setup pnpm
         run: npm install -g "$(node -p 'require("./package.json").packageManager.split("+")[0]')"
 
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
       - name: Resolve version
         id: release
         env:
@@ -65,6 +63,25 @@ jobs:
           MOBILE_APP_CONFIG_PATH: uika-app-version.json
           MOBILE_ANDROID_PUBLISH_RELEASE: ${{ github.event.inputs.publish }}
         run: node scripts/prepare-android-release.mjs
+
+      - name: Decide whether to publish
+        id: decide
+        env:
+          FORCED: ${{ steps.release.outputs.publish_release }}
+        run: |
+          set -euo pipefail
+          if [ "$FORCED" = "true" ]; then
+            publish=true
+          elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            publish="$(node scripts/uika/publish-rains3.mjs --is-unpublished)"
+          else
+            publish=false
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          echo "Version ${{ steps.release.outputs.version }}: publish=$publish"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
 
       - name: Setup JDK 17
         uses: actions/setup-java@v5
@@ -78,7 +95,7 @@ jobs:
       # Releases must use the Uika key so installed apps can update; plain builds fall back to debug signing.
       - name: Prepare signing key
         env:
-          PUBLISH: ${{ steps.release.outputs.publish_release }}
+          PUBLISH: ${{ steps.decide.outputs.publish }}
           KEYSTORE_BASE64: ${{ secrets.UIKA_ANDROID_KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.UIKA_ANDROID_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.UIKA_ANDROID_KEY_ALIAS }}
@@ -97,7 +114,7 @@ jobs:
             } >> "$GITHUB_ENV"
             echo "Signing with the Uika release key."
           elif [ "$PUBLISH" = "true" ]; then
-            echo "::error::Release builds need the UIKA_ANDROID_* signing secrets (see README.md)."
+            echo "::error::Publishing needs the UIKA_ANDROID_* signing secrets (see README.md)."
             exit 1
           else
             echo "::warning::UIKA_ANDROID_* secrets are not set; this test build is debug-signed and is not published."
@@ -139,10 +156,33 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
       - name: Download APK
         uses: actions/download-artifact@v8
         with:
           name: uika-mobile-apk
+          path: dist
+
+      # RainS3 first: it is what users in China download from and what the in-app updater reads.
+      - name: Publish to RainS3
+        env:
+          UIKA_S3_ACCESS_KEY: ${{ secrets.UIKA_S3_ACCESS_KEY }}
+          UIKA_S3_SECRET_KEY: ${{ secrets.UIKA_S3_SECRET_KEY }}
+          APK: ${{ needs.build.outputs.apk }}
+        run: |
+          set -euo pipefail
+          if [ -z "$UIKA_S3_ACCESS_KEY" ] || [ -z "$UIKA_S3_SECRET_KEY" ]; then
+            echo "::error::Publishing needs the UIKA_S3_ACCESS_KEY / UIKA_S3_SECRET_KEY secrets (see README.md)."
+            exit 1
+          fi
+          node mobile/scripts/uika/publish-rains3.mjs "dist/$APK"
 
       - name: Publish GitHub Release
         env:
@@ -152,10 +192,11 @@ jobs:
           VERSION: ${{ needs.build.outputs.version }}
         run: |
           set -euo pipefail
+          cd dist
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release upload "$TAG" "$APK" "$APK.sha256" --clobber --repo "$GITHUB_REPOSITORY"
           else
             gh release create "$TAG" "$APK" "$APK.sha256" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
               --title "Uika 手机端 $VERSION（Android）" \
-              --notes "下载 $APK 安装到安卓手机。需要电脑端 Uika 配合使用；外网连接需在电脑端登录 uika 账户并选择 Uika Relay。"
+              --notes "国内下载：https://uika-agent.cn-nb1.rains3.com/uika-mobile/index.html 。需要电脑端 Uika 配合使用；外网连接需在电脑端登录 uika 账户并选择 Uika Relay。"
           fi

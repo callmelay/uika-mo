@@ -32,14 +32,14 @@ export function slackErrorMessage(
     case 'signed_out':
       return t(
         'bots.host.errors.signedOut',
-        'Sign {{host}} in to Orca Cloud to connect {{service}}.',
+        'Sign {{host}} in to Uika Cloud to connect {{service}}.',
         {
           host: hostName,
           service: 'Slack'
         }
       )
     case 'account_changed':
-      return t('bots.host.errors.accountChanged', '{{host}}’s Orca sign-in changed. Start again.', {
+      return t('bots.host.errors.accountChanged', '{{host}}’s Uika sign-in changed. Start again.', {
         host: hostName
       })
     case 'invalid_request':
@@ -65,7 +65,7 @@ export function slackErrorMessage(
     case 'unknown_bot':
       return t(
         'bots.slack.errors.unknownBot',
-        'Orca Cloud has not seen this bot yet. Try again in a minute.'
+        'Uika Cloud has not seen this bot yet. Try again in a minute.'
       )
     case 'wrong_workspace':
       return t(
@@ -77,7 +77,7 @@ export function slackErrorMessage(
     case 'cloud_unreachable':
       return t(
         'bots.slack.errors.unreachable',
-        'Orca Cloud could not be reached. Check your connection and try again.'
+        'Uika Cloud could not be reached. Check your connection and try again.'
       )
     default:
       return t('bots.errors.generic', 'Something went wrong. Try again.')

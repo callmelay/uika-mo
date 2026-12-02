@@ -92,7 +92,7 @@ afterEach(() => {
   pasted = null
 })
 
-it("keeps today's trip when Orca's browser shows the page", async () => {
+it("keeps today's trip when Uika's browser shows the page", async () => {
   const client = await connected([CONNECTOR_SIGN_IN_ON_PHONE_RUNTIME_CAPABILITY])
   await startLinear(client)
   await answer(client, 'browser.tabCreate', { browserPageId: 'p1' })
@@ -112,7 +112,7 @@ it("keeps today's not-routed on a host that can't take the sign-in back", async 
   expect(opened).toEqual([])
 })
 
-it("keeps Linear's and GitHub's not-routed where Open Orca's link can't reach the waiting trip", async () => {
+it("keeps Linear's and GitHub's not-routed where Open Uika's link can't reach the waiting trip", async () => {
   const client = await connected([CONNECTOR_SIGN_IN_ON_PHONE_RUNTIME_CAPABILITY])
   await startLinear(client)
   await answer(client, 'browser.tabCreate', null)
@@ -136,7 +136,7 @@ it("keeps Linear's and GitHub's not-routed where Open Orca's link can't reach th
   expect(opened).toEqual([])
 })
 
-it("opens the page in this phone's browser and redeems its own Open Orca link on its host", async () => {
+it("opens the page in this phone's browser and redeems its own Open Uika link on its host", async () => {
   publishConnectorReturnReach(true)
   const client = await connected([CONNECTOR_SIGN_IN_ON_PHONE_RUNTIME_CAPABILITY])
   await startLinear(client)

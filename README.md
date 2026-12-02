@@ -44,18 +44,25 @@ cd android && ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
 
 ## 自动打包与发布（GitHub Actions）
 
-- 推送到 `main`：自动构建一次 APK（作为 Actions 产物，不发布），用于检查能否构建。
-- 发布新版本：
-  1. 修改 `mobile/uika-app-version.json` 里的 `version`（如 `1.0.1`）和 `versionCode`（必须比上次大），提交；
-     （Uika 的版本号单独放在这个文件里，`app.json` 保持上游 Orca 的原样）
-  2. 打标签并推送：`git tag android-v1.0.1 && git push origin android-v1.0.1`；
-  3. 流水线构建正式签名的 APK，发布到本仓库的 Releases。
-- 也可以在 Actions 页面手动运行 Android Release，勾选 publish 发布当前版本。
+每次推送到 `main`，GitHub 都会自动打包。是否发布由 `mobile/uika-app-version.json` 决定：
+
+- **版本号没变**：只打包检查能否构建（APK 作为 Actions 产物保留），**不发布**。
+- **版本号比雨云上已发布的新**：自动用正式密钥签名，**上传到雨云**（更新下载页和 `latest.json`，用户 App 内会收到更新提示），
+  再发布到本仓库的 Releases。本地不需要打包。
+
+发布新版本只需要：
+
+1. 修改 `mobile/uika-app-version.json` 的 `version`（如 `1.0.2`）和 `versionCode`（必须比上次大）；
+   （Uika 的版本号单独放在这个文件里，`app.json` 保持上游 Orca 的原样）
+2. 提交并推送到 `main`。
+
+也可以推送 `android-v<版本>` 标签，或在 Actions 页面手动运行 Android Release 并勾选 publish，强制重新发布当前版本。
 
 国内用户的下载地址是雨云（RainS3）上的下载页：<https://uika-agent.cn-nb1.rains3.com/uika-mobile/index.html>，
 电脑端 Uika「手机」页的下载二维码和 App 内的「检查更新」都指向这里（读取同目录的 `latest.json`）。
+发布脚本：`mobile/scripts/uika/publish-rains3.mjs`，下载页：`mobile/scripts/uika/download-page.html`。
 
-### 签名密钥（发布必需）
+### 发布需要的 Secrets
 
 在仓库 **Settings → Secrets and variables → Actions** 添加：
 
@@ -65,6 +72,8 @@ cd android && ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
 | `UIKA_ANDROID_KEYSTORE_PASSWORD` | keystore 密码 |
 | `UIKA_ANDROID_KEY_ALIAS` | 密钥别名 |
 | `UIKA_ANDROID_KEY_PASSWORD` | 密钥密码 |
+| `UIKA_S3_ACCESS_KEY` | 雨云对象存储 Access Key |
+| `UIKA_S3_SECRET_KEY` | 雨云对象存储 Secret Key |
 
 签名密钥要**永久保存好**：换了密钥，已安装的用户就无法覆盖升级。
 

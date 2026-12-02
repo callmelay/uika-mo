@@ -174,12 +174,12 @@ export function MobileBotGitHubSetup(props: {
                 failed
                   ? undefined
                   : joinSentences([
-                      t('bots.connect.opensOnHost', 'Opens in Orca’s browser on {{host}}.', {
+                      t('bots.connect.opensOnHost', 'Opens in Uika’s browser on {{host}}.', {
                         host: hostName
                       }),
                       t(
                         'bots.github.connect.readsOnly',
-                        'Orca only reads your GitHub username and id.'
+                        'Uika only reads your GitHub username and id.'
                       )
                     ])
               }
@@ -234,16 +234,16 @@ export function MobileBotGitHubSetup(props: {
             <ListRow
               leading={<ArrowUpRight size={18} color={colors.accentBlue} />}
               accent
-              title={t('bots.github.setup.install', 'Install the Orca app')}
+              title={t('bots.github.setup.install', 'Install the Uika app')}
               subtitle={
                 trip.status === 'linked' && trip.link?.install === 'requested'
                   ? t(
                       'bots.github.connect.requested',
-                      'An owner of the organization has been asked to approve the Orca app.'
+                      'An owner of the organization has been asked to approve the Uika app.'
                     )
                   : t(
                       'bots.github.connect.notInstalled',
-                      'The Orca app is not on any of your repositories yet.'
+                      'The Uika app is not on any of your repositories yet.'
                     )
               }
               accessory={

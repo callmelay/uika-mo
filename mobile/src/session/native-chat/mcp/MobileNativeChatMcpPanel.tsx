@@ -174,7 +174,7 @@ function McpHostUpdateNotice({ t }: { t: Translate }) {
   const target = useHostUpdateNoticeTarget()
   return (
     <Notice
-      text={t('chat.mcp.needsNewerOrca', 'Update Orca on {{host}} to manage MCP servers here.', {
+      text={t('chat.mcp.needsNewerOrca', 'Update Uika on {{host}} to manage MCP servers here.', {
         host: target.name
       })}
       action={

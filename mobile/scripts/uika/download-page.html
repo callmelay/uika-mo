@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下载 Uika 手机端</title>
+<link rel="icon" href="uika-icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #fffdf7; --fg: #111; --muted: #6b6b6b; --card: #fff; --line: #ece8dc; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #f4f2ec; --muted: #9a9a9a; --card: #1b1b1b; --line: #2a2a2a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  main { width: min(420px, 100% - 40px); text-align: center; padding: 40px 0; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+  h1 { font-size: 24px; margin: 20px 0 6px; }
+  p { color: var(--muted); margin: 0 0 24px; }
+  .btn { display: block; padding: 14px 18px; border-radius: 12px; background: var(--fg); color: var(--bg);
+    text-decoration: none; font-weight: 600; margin-bottom: 12px; }
+  .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; text-align: left;
+    font-size: 14px; color: var(--muted); margin-top: 16px; }
+  .card b { color: var(--fg); }
+  .meta { font-size: 13px; color: var(--muted); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="uika-icon.png" alt="Uika">
+  <h1>Uika 手机端</h1>
+  <p>在手机上查看和操作电脑上的 Uika</p>
+
+  <div id="android">
+    <a id="apk" class="btn" href="#" aria-disabled="true">下载安卓版</a>
+    <div id="meta" class="meta">正在获取最新版本…</div>
+    <div class="card">
+      <b>安装提示</b><br>
+      下载后打开 APK 安装；如提示「禁止安装未知来源应用」，请在系统设置里允许浏览器安装应用。<br>
+      在微信里打开本页时，请点右上角「…」选择「在浏览器打开」再下载。
+    </div>
+  </div>
+
+  <div id="ios" class="hidden">
+    <a class="btn" aria-disabled="true">iOS 版即将上线</a>
+    <div class="card">iPhone 版本正在准备中，上线后可在本页下载。目前可在电脑端使用全部功能。</div>
+  </div>
+
+  <div class="card">
+    <b>怎么连接电脑</b><br>
+    打开电脑上的 Uika → 设置 → 手机，用手机 App 扫描二维码即可配对。
+  </div>
+</main>
+<script>
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS) {
+    document.getElementById('android').classList.add('hidden');
+    document.getElementById('ios').classList.remove('hidden');
+  }
+  fetch('latest.json?t=' + Date.now(), { cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((m) => {
+      const a = document.getElementById('apk');
+      a.href = m.apk;
+      a.removeAttribute('aria-disabled');
+      a.textContent = '下载安卓版 ' + m.version;
+      const mb = m.size ? (m.size / 1048576).toFixed(1) + ' MB · ' : '';
+      document.getElementById('meta').textContent = mb + '更新于 ' + new Date(m.publishedAt).toLocaleDateString('zh-CN');
+    })
+    .catch(() => { document.getElementById('meta').textContent = '暂时无法获取版本信息，请稍后刷新重试。'; });
+</script>
+</body>
+</html>

@@ -43,7 +43,7 @@
       "errors": {
         "ownerSilent": "O dispositivo que iniciou este login parou de responder.",
         "superseded": "Uma alteração de conta neste host interrompeu o login. Inicie novamente.",
-        "noPrompt": "O comando de login do servidor não mostrou um link de login em um minuto. Atualize o Orca no servidor e tente novamente.",
+        "noPrompt": "O comando de login do servidor não mostrou um link de login em um minuto. Atualize o Uika no servidor e tente novamente.",
         "failed": "Falha no login. Tente novamente."
       },
       "starting": "Iniciando login em {{host}}…",
@@ -161,7 +161,7 @@
       "stepProgress": "Etapa {{step}} de {{total}}"
     },
     "notifications": {
-      "description": "Receba alertas dos agentes mesmo com o app fechado. Enviados pelo serviço de notificações push do Orca e pela Apple ou pelo Google."
+      "description": "Receba alertas dos agentes mesmo com o app fechado. Enviados pelo serviço de notificações push do Uika e pela Apple ou pelo Google."
     },
     "pair": {
       "backToHome": "Voltar ao início",
@@ -179,20 +179,20 @@
     "pairScan": {
       "connecting": "Conectando…",
       "invalidPairingCode": "Código de pareamento inválido — copie-o do seu computador e cole novamente",
-      "invalidQrCode": "Código QR do Orca inválido",
+      "invalidQrCode": "Código QR do Uika inválido",
       "openSettings": "Abrir Configurações",
       "pairingFailed": "Falha no pareamento: {{error}}",
       "pasteCodeMessage": "Copie o código que aparece abaixo do QR no seu computador.",
       "pasteCodePlaceholder": "orca://pair?code=... ou cole o código",
       "pasteCodeTitle": "Colar código de pareamento",
-      "runtimeAccessLink": "Este link é para outro app do Orca. Escaneie o código em Configurações → Mobile no seu computador ou execute orca pair --mobile no seu servidor.",
+      "runtimeAccessLink": "Este link é para outro app do Uika. Escaneie o código em Configurações → Mobile no seu computador ou execute orca pair --mobile no seu servidor.",
       "couldNotPair": "Não foi possível parear",
       "pasteCode": "Colar código",
       "retry": "Tentar novamente",
       "cameraOff": "A câmera está desativada",
       "allowCameraOrPaste": "Permita o uso da câmera para escanear ou cole o código.",
       "allowCamera": "Permitir câmera",
-      "pointAtCode": "Aponte para o código no Orca do seu computador",
+      "pointAtCode": "Aponte para o código no Uika do seu computador",
       "scanCode": "Escanear código",
       "downloadCodeScanned": "Esse é o código de download. Escaneie o código de pareamento em Configurações → Mobile no seu computador."
     },
@@ -221,7 +221,7 @@
       "weightMedium": "Médio",
       "fontPickerTitle": "Fonte do terminal",
       "fontsOnDevice": "Neste dispositivo",
-      "fontsIncluded": "Incluídas no Orca",
+      "fontsIncluded": "Incluídas no Uika",
       "systemMono": "Monoespaçada do sistema",
       "defaultFont": "Padrão",
       "resetFont": "Restaurar configurações de fonte",
@@ -243,15 +243,15 @@
   },
   "appMove": {
     "play": {
-      "title": "O Orca agora está no Google Play",
+      "title": "O Uika agora está no Google Play",
       "description": "Este app continua funcionando, mas as atualizações agora vêm do Google Play. A troca leva só alguns minutos.",
-      "installTitle": "Instale o Orca pelo Google Play",
+      "installTitle": "Instale o Uika pelo Google Play",
       "installDescription": "Você pode fazer isso agora, de onde estiver.",
       "openGooglePlay": "Abrir o Google Play",
       "cantUseGooglePlay": "Não consigo usar o Google Play"
     },
     "download": {
-      "title": "Baixe o novo app do Orca",
+      "title": "Baixe o novo app do Uika",
       "description": "Este app continua funcionando, mas as atualizações e correções de segurança agora vêm pelo novo app. A troca leva só alguns minutos.",
       "installTitle": "Baixe o novo app",
       "installDescription": "Se o celular pedir, permita que o navegador instale apps.",
@@ -260,7 +260,7 @@
       "keepThisVersionNote": "Você vai ficar sem as correções de segurança. Vamos lembrar você em uma semana."
     },
     "pairTitle": "Pareie com o seu computador",
-    "pairDescription": "No Orca do seu computador, vá em Configurações → Mobile e escaneie o código.",
+    "pairDescription": "No Uika do seu computador, vá em Configurações → Mobile e escaneie o código.",
     "deleteTitle": "Exclua este app",
     "deleteDescription": "Assim que o novo app mostrar seus agentes. Até lá, continue usando este.",
     "dataKept": "Seus agentes, chats e workspaces ficam salvos no seu computador, então você verá tudo no novo app.",
@@ -308,7 +308,7 @@
       "typingFailed": "A digitação não chegou à página"
     },
     "stream": {
-      "updateApp": "Atualize o aplicativo Orca para transmitir as guias do navegador aqui.",
+      "updateApp": "Atualize o aplicativo Uika para transmitir as guias do navegador aqui.",
       "hostCannotStream": "Este host não pode transmitir abas do navegador aqui.",
       "checking": "Verificando o suporte de streaming do navegador de desktop.",
       "pageUnavailable": "A página do navegador ainda não está disponível.",
@@ -320,13 +320,13 @@
       "connectionNotSecure": "A conexão não é segura",
       "certificateNameMismatch": "O certificado não corresponde a {{value0}}.",
       "certificateDateInvalid": "O certificado de {{value0}} não é válido na data e hora atuais.",
-      "certificateAuthorityInvalid": "O Orca não confia na autoridade que emitiu o certificado de {{value0}}.",
-      "certificateVerificationFailed": "O Orca não conseguiu verificar o certificado de {{value0}}.",
+      "certificateAuthorityInvalid": "O Uika não confia na autoridade que emitiu o certificado de {{value0}}.",
+      "certificateVerificationFailed": "O Uika não conseguiu verificar o certificado de {{value0}}.",
       "proceedUnsafe": "Continuar Assim Mesmo (Inseguro)",
       "connecting": "Conectando…",
       "certificateChallengeExpired": "Esta aprovação de certificado expirou. Tente novamente a página para solicitar uma nova.",
       "certificateChallengeChanged": "A solicitação de certificado foi alterada. Tente novamente a página e revise o novo aviso.",
-      "certificateProceedFailed": "O Orca não conseguiu aprovar esta solicitação de certificado. Tente novamente a página.",
+      "certificateProceedFailed": "O Uika não conseguiu aprovar esta solicitação de certificado. Tente novamente a página.",
       "certificateChallengeUnavailable": "Esta solicitação de certificado não está mais disponível. Tente novamente a página para solicitar uma nova."
     },
     "pagePrompt": {
@@ -455,7 +455,7 @@
       "copyFailed": "Não foi possível copiar a imagem",
       "saveFailed": "Não foi possível salvar a imagem",
       "shareFailed": "Não foi possível compartilhar a imagem",
-      "photosAccessDenied": "Permita que o Orca adicione fotos em Ajustes",
+      "photosAccessDenied": "Permita que o Uika adicione fotos em Ajustes",
       "imageTooLarge": "Esta imagem é grande demais",
       "previousImage": "Imagem anterior",
       "nextImage": "Próxima imagem"
@@ -535,30 +535,30 @@
     },
     "orcaStop": {
       "canContinue": "Você pode continuar nesta conversa.",
-      "crash": "O Orca ({{machine}}) parou inesperadamente enquanto esta resposta estava em andamento.",
-      "quit": "O Orca ({{machine}}) foi fechado enquanto esta resposta estava em andamento.",
+      "crash": "O Uika ({{machine}}) parou inesperadamente enquanto esta resposta estava em andamento.",
+      "quit": "O Uika ({{machine}}) foi fechado enquanto esta resposta estava em andamento.",
       "reboot": "{{machine}} reiniciou enquanto esta resposta estava em andamento.",
       "rebootUnnamed": "O servidor remoto reiniciou enquanto esta resposta estava em andamento.",
-      "remote": "O Orca ({{machine}}) parou enquanto esta resposta estava em andamento.",
+      "remote": "O Uika ({{machine}}) parou enquanto esta resposta estava em andamento.",
       "unnamedServer": "o servidor remoto",
-      "update": "O Orca ({{machine}}) reiniciou para uma atualização enquanto esta resposta estava em andamento."
+      "update": "O Uika ({{machine}}) reiniciou para uma atualização enquanto esta resposta estava em andamento."
     },
     "interruptedContinue": {
       "failed": "Não foi possível continuar este chat. Tente novamente ou envie uma mensagem.",
       "explanation": "Ao continuar, o agente verifica primeiro se a última etapa foi concluída."
     },
     "restartNote": {
-      "continued": "O Orca pediu a este agente que continuasse após uma reinicialização. Seu próprio prompt não foi reenviado.",
-      "refused": "O Orca não conseguiu continuar este chat após a reinicialização. Envie uma mensagem para continuar.",
-      "unconfirmed": "O Orca pediu a este agente que continuasse após a reinicialização, mas não conseguiu confirmar que ele continuou. Confira a última resposta dele antes de enviar outra mensagem.",
-      "notConnected": "O Orca não conseguiu reconectar este chat após a reinicialização, por isso não pediu ao agente que continuasse."
+      "continued": "O Uika pediu a este agente que continuasse após uma reinicialização. Seu próprio prompt não foi reenviado.",
+      "refused": "O Uika não conseguiu continuar este chat após a reinicialização. Envie uma mensagem para continuar.",
+      "unconfirmed": "O Uika pediu a este agente que continuasse após a reinicialização, mas não conseguiu confirmar que ele continuou. Confira a última resposta dele antes de enviar outra mensagem.",
+      "notConnected": "O Uika não conseguiu reconectar este chat após a reinicialização, por isso não pediu ao agente que continuasse."
     },
     "sendError": {
       "dismiss": "Descartar"
     },
     "permission": {
       "needsAccessTo": "Precisa de acesso a: ",
-      "newerVersionRequired": "Esta solicitação requer uma versão mais recente do Orca.",
+      "newerVersionRequired": "Esta solicitação requer uma versão mais recente do Uika.",
       "planFile": "Arquivo do plano: {{filePath}}",
       "reason": "Motivo: "
     },
@@ -589,7 +589,7 @@
       "waitingFor": "Será enviada quando {{host}} voltar",
       "waiting": "Será enviada quando o computador voltar",
       "behind": "Aguardando — uma mensagem anterior precisa de atenção",
-      "closed": "Não enviada antes de o Orca fechar"
+      "closed": "Não enviada antes de o Uika fechar"
     },
     "receipt": {
       "cancelled": "Cancelado",
@@ -854,9 +854,9 @@
       "autoContinueCancel": "Não continuar",
       "statusResetAt": "Redefinido às {{time}}",
       "statusResetsAt": "Redefine às {{time}}",
-      "statusContinuesShortly": "O Orca continuará em breve",
-      "statusContinuesThen": "O Orca continuará então",
-      "statusWontContinue": "O Orca não continuará automaticamente"
+      "statusContinuesShortly": "O Uika continuará em breve",
+      "statusContinuesThen": "O Uika continuará então",
+      "statusWontContinue": "O Uika não continuará automaticamente"
     },
     "useImageUpload": {
       "attachFailed": "Falha ao anexar",
@@ -950,10 +950,10 @@
       "historyLimit": "Esta conversa é longa demais para voltar a uma mensagem anterior. Nada foi alterado.",
       "providerRefused": "O agente não conseguiu voltar a esta mensagem.",
       "proofMismatch": "O histórico do agente não corresponde a este chat. Confira a conversa antes de continuar.",
-      "outcomeUnknown": "O Orca não conseguiu confirmar se a conversa voltou a uma mensagem anterior. Ele verifica antes de enviar sua próxima mensagem.",
-      "refused": "O Orca não conseguiu voltar a esta mensagem. Confira a conversa antes de continuar.",
+      "outcomeUnknown": "O Uika não conseguiu confirmar se a conversa voltou a uma mensagem anterior. Ele verifica antes de enviar sua próxima mensagem.",
+      "refused": "O Uika não conseguiu voltar a esta mensagem. Confira a conversa antes de continuar.",
       "unavailable": "Aguarde o término da conexão do chat.",
-      "outcomeUnknownReturned": "O Orca não conseguiu confirmar se a conversa voltou a esta mensagem. Sua mensagem está de volta no campo de texto, e o Orca verifica a conversa antes de enviar sua próxima mensagem.",
+      "outcomeUnknownReturned": "O Uika não conseguiu confirmar se a conversa voltou a esta mensagem. Sua mensagem está de volta no campo de texto, e o Uika verifica a conversa antes de enviar sua próxima mensagem.",
       "timeout": "O chat não foi atualizado depois de voltar a esta mensagem. Abra novamente para ver a versão mais recente.",
       "pending": "Aguarde a conversa voltar à mensagem anterior."
     },
@@ -1075,7 +1075,7 @@
           "guideHere": "Me guie aqui",
           "guideBrowser": "Me guie no meu navegador",
           "doItNote": "{{bot}} clica por você",
-          "guideHereNote": "Você clica, no Orca",
+          "guideHereNote": "Você clica, no Uika",
           "guideBrowserNote": "Você clica, no seu navegador"
         },
         "notNow": "Agora não",
@@ -1102,7 +1102,7 @@
         "connect": {
           "titleAccount": "Entre para conectar {{email}}",
           "title": "Entre para conectar",
-          "onComputer": "Entre no Google pelo Orca no seu computador.",
+          "onComputer": "Entre no Google pelo Uika no seu computador.",
           "signIn": "Entrar no Google"
         },
         "movedDown": "Continua mais abaixo.",
@@ -1112,7 +1112,7 @@
         },
         "copied": "Copiado. Envie para o administrador do Google.",
         "action": {
-          "onComputer": "Para “{{action}}”, use o Orca no seu computador.",
+          "onComputer": "Para “{{action}}”, use o Uika no seu computador.",
           "makeNewKey": "Criar nova chave",
           "importKey": "Importar arquivo de chave",
           "allow": "Permitir {{services}}",
@@ -1162,7 +1162,7 @@
           },
           "branding": {
             "start": "Clique em <b>Get started</b>.",
-            "name": "Nome do app <b>Orca</b> e seu e-mail como e-mail de suporte.",
+            "name": "Nome do app <b>Uika</b> e seu e-mail como e-mail de suporte.",
             "external": "Público: <b>External</b>.",
             "internal": "Público: <b>Internal</b>.",
             "either": "Público: <b>External</b> para uma conta do Gmail, <b>Internal</b> para uma conta de trabalho.",
@@ -1181,7 +1181,7 @@
           "client": {
             "type": "Tipo de aplicativo: <b>Desktop app</b>, depois <b>Create</b>.",
             "agent": "Se aparecer <b>Use this client for an AI-powered agent</b>, marque essa opção.",
-            "download": "Clique em <b>Download JSON</b>. O Orca salva a chave."
+            "download": "Clique em <b>Download JSON</b>. O Uika salva a chave."
           }
         },
         "blocker": {
@@ -1189,7 +1189,7 @@
           "stopped": "Configuração interrompida.",
           "paused": "A configuração foi pausada em {{step}}. Tudo até aqui está salvo.",
           "yourTurn": "Sua vez: {{step}}.",
-          "noKey": "O Orca precisa da chave do app primeiro.",
+          "noKey": "O Uika precisa da chave do app primeiro.",
           "keyGone": "A chave deste app não funciona mais: foi removida no Google Cloud.",
           "keyOtherProject": "A chave salva é para o projeto {{keyProject}}, não {{project}}.",
           "otherAccount": "Você entrou como {{signedIn}}; esta configuração era para {{wanted}}.",
@@ -1197,7 +1197,7 @@
           "needsPermission": "Quase lá: permita {{services}}. O Google mostra uma caixa para cada um; marque todas.",
           "apiOff": "{{services}} está desativado no Google Cloud.",
           "adminBlocked": "O administrador do Google da sua empresa bloqueou {{services}}.",
-          "checkFailed": "O Orca não conseguiu verificar {{services}}."
+          "checkFailed": "O Uika não conseguiu verificar {{services}}."
         },
         "ownerStep": "Passo {{step}} de 3",
         "adminRequest": "Marque este app do Google como Confiável no Admin Console (Segurança › Controles de API › Gerenciar acesso de apps de terceiros): {{clientId}}"
@@ -1209,7 +1209,7 @@
         "stayed": "Permaneceu em {{app}}: {{things}}. Nada em {{app}} foi alterado.",
         "unchanged": "Nada em {{app}} foi alterado.",
         "paused": "As automações estão pausadas para que nada seja executado duas vezes. Ative-as depois que o bot antigo for desligado em {{app}}.",
-        "soulOnComputer": "Abra a alma e a memória no Orca do seu computador."
+        "soulOnComputer": "Abra a alma e a memória no Uika do seu computador."
       },
       "importPlan": {
         "comes": "Será importado",
@@ -1237,8 +1237,8 @@
         "checkAgain": "Verificar novamente",
         "connectTitle": "Conectar {{app}}",
         "connecting": "Aguardando você concluir o login no navegador",
-        "connectKeyNote": "Abre o Composio para inserir sua chave de API do {{app}}. O Composio a guarda, não o Orca.",
-        "connectNote": "Abre o login do {{app}} pelo Composio no seu navegador. O Composio guarda este login, não o Orca.",
+        "connectKeyNote": "Abre o Composio para inserir sua chave de API do {{app}}. O Composio a guarda, não o Uika.",
+        "connectNote": "Abre o login do {{app}} pelo Composio no seu navegador. O Composio guarda este login, não o Uika.",
         "signInOnComposio": "Entre no {{app}} na página do Composio.",
         "openAgain": "Abrir novamente",
         "cancel": "Cancelar",
@@ -1248,10 +1248,10 @@
         "byHandPaste": "No Composio, abra as configurações do seu projeto, depois Webhooks, e cole o endereço.",
         "byHandOpen": "Abrir Composio",
         "byHandDone": "Concluído",
-        "byHandDoneNote": "O Orca então ativa o {{trigger}} e salva o segredo de assinatura do Composio.",
+        "byHandDoneNote": "O Uika então ativa o {{trigger}} e salva o segredo de assinatura do Composio.",
         "eventsTitle": "Fazer o Composio chamar {{bot}} em {{trigger}}",
         "eventsReplaceNote": "Seu projeto no Composio já envia os eventos para outro endereço. Ao configurar isto, eles passam a ser enviados para cá, e aquele endereço deixa de recebê-los.",
-        "eventsOneAddressNote": "O Orca ativa o {{trigger}} para seu login. Os eventos do seu projeto no Composio chegam ao Orca em um endereço só, e cada um vai para o bot correspondente.",
+        "eventsOneAddressNote": "O Uika ativa o {{trigger}} para seu login. Os eventos do seu projeto no Composio chegam ao Uika em um endereço só, e cada um vai para o bot correspondente.",
         "eventsDone": "✓ Configurado",
         "eventsChosenByHand": "Fazendo no Composio",
         "eventsReplace": "Substituir e configurar",
@@ -1278,7 +1278,7 @@
         "goneDetail": "Configure novamente nas Ferramentas do bot.",
         "readyAs": "Como {{label}}. Seus logins nos apps ficam com o Composio.",
         "custody": "Seus logins nos apps ficam com o Composio.",
-        "browseOnComputer": "Veja mais apps nas Ferramentas do bot no Orca do seu computador.",
+        "browseOnComputer": "Veja mais apps nas Ferramentas do bot no Uika do seu computador.",
         "browse": "Ver mais apps"
       },
       "webhookSetup": {
@@ -1394,7 +1394,7 @@
       "pasteHint": "Quando o navegador chegar a uma página que não carrega, copie o endereço e cole aqui.",
       "manage": "Gerenciar servidores MCP",
       "stillFailing": "Continua falhando após reconectar.",
-      "needsNewerOrca": "Atualize o Orca em {{host}} para gerenciar os servidores MCP aqui."
+      "needsNewerOrca": "Atualize o Uika em {{host}} para gerenciar os servidores MCP aqui."
     }
   },
   "common": {
@@ -1426,7 +1426,7 @@
     "offline": {
       "waitingFor": "Esperando por {{host}}",
       "waiting": "Aguardando host",
-      "message": "Verifique se o host está ativado e se o Orca está em execução.",
+      "message": "Verifique se o host está ativado e se o Uika está em execução.",
       "reconnect": "Reconectar"
     },
     "noMatch": {
@@ -1457,7 +1457,7 @@
       "repair": "Parear novamente"
     },
     "desktopLinkPairing": {
-      "message": "Este telefone foi pareado com um link para outro app do Orca, por isso os chats estão ocultos. Pareie novamente com o código em Configurações → Mobile no seu computador ou execute orca pair --mobile no seu servidor.",
+      "message": "Este telefone foi pareado com um link para outro app do Uika, por isso os chats estão ocultos. Pareie novamente com o código em Configurações → Mobile no seu computador ou execute orca pair --mobile no seu servidor.",
       "repair": "Parear novamente",
       "title": "Os chats estão ocultos neste telefone"
     },
@@ -1660,7 +1660,7 @@
     },
     "jiraConnectPrompt": {
       "checkAgain": "Verificar novamente",
-      "connectHint": "Adicione seu site do Jira no Orca para desktop em Configurações → Integrações e verifique novamente.",
+      "connectHint": "Adicione seu site do Jira no Uika para desktop em Configurações → Integrações e verifique novamente.",
       "connectOnDesktop": "Conecte o Jira no seu desktop",
       "credentialUnreadable": "Não foi possível ler as credenciais salvas do Jira: {{credentialError}}",
       "connectTitle": "Conecte sua conta do Jira",
@@ -1745,21 +1745,21 @@
     },
     "protocolBlockScreen": {
       "backToHosts": "Voltar para hosts",
-      "getVersion": "Baixar o Orca {{version}}",
-      "mobileTooOldAppStore": "Este host precisa de uma versão mais recente do Orca Mobile. Atualize o Orca Mobile pela App Store e tente se conectar a este host novamente.",
-      "mobileTooOldGooglePlay": "Este host precisa de uma versão mais recente do Orca Mobile. Atualize o Orca Mobile pelo Google Play e tente se conectar a este host novamente.",
-      "mobileTooOldGitHubReleases": "Este host precisa de uma versão mais recente do Orca Mobile. Atualize o Orca Mobile pelo GitHub Releases e tente se conectar a este host novamente.",
+      "getVersion": "Baixar o Uika {{version}}",
+      "mobileTooOldAppStore": "Este host precisa de uma versão mais recente do Uika Mobile. Atualize o Uika Mobile pela App Store e tente se conectar a este host novamente.",
+      "mobileTooOldGooglePlay": "Este host precisa de uma versão mais recente do Uika Mobile. Atualize o Uika Mobile pelo Google Play e tente se conectar a este host novamente.",
+      "mobileTooOldGitHubReleases": "Este host precisa de uma versão mais recente do Uika Mobile. Atualize o Uika Mobile pelo GitHub Releases e tente se conectar a este host novamente.",
       "openAppStore": "Abrir a App Store",
       "openGooglePlay": "Abrir o Google Play",
       "openGitHubReleases": "Abrir GitHub Releases",
       "refreshRecoveryNote": "Se esta mensagem persistir, remova este host e faça o pareamento novamente.",
       "refreshWorkspaceBody": "O espaço de trabalho em cache deste host é mais antigo do que o host espera. Reconecte-se a este host para baixar a versão atual.",
       "refreshWorkspaceTitle": "Atualizar o espaço de trabalho mobile",
-      "updateMobileTitle": "Atualizar o Orca Mobile",
+      "updateMobileTitle": "Atualizar o Uika Mobile",
       "updateRecoveryNote": "Já atualizou? Volte para Hosts e atualize a conexão. Se esta mensagem persistir, remova este host e faça o pareamento novamente.",
-      "workspaceNeedsUpdateAppStore": "O espaço de trabalho mobile deste host precisa de uma versão mais recente do Orca Mobile. Atualize o Orca Mobile pela App Store e tente se conectar a este host novamente.",
-      "workspaceNeedsUpdateGooglePlay": "O espaço de trabalho mobile deste host precisa de uma versão mais recente do Orca Mobile. Atualize o Orca Mobile pelo Google Play e tente se conectar a este host novamente.",
-      "workspaceNeedsUpdateGitHubReleases": "O espaço de trabalho mobile deste host precisa de uma versão mais recente do Orca Mobile. Atualize o Orca Mobile pelo GitHub Releases e tente se conectar a este host novamente."
+      "workspaceNeedsUpdateAppStore": "O espaço de trabalho mobile deste host precisa de uma versão mais recente do Uika Mobile. Atualize o Uika Mobile pela App Store e tente se conectar a este host novamente.",
+      "workspaceNeedsUpdateGooglePlay": "O espaço de trabalho mobile deste host precisa de uma versão mais recente do Uika Mobile. Atualize o Uika Mobile pelo Google Play e tente se conectar a este host novamente.",
+      "workspaceNeedsUpdateGitHubReleases": "O espaço de trabalho mobile deste host precisa de uma versão mais recente do Uika Mobile. Atualize o Uika Mobile pelo GitHub Releases e tente se conectar a este host novamente."
     },
     "richMarkdownEditor": {
       "imageUrl": "URL da imagem",
@@ -2071,7 +2071,7 @@
       "disconnected": "Desconectado",
       "hostFallback": "Host",
       "hostOffline": "{{host}} está off-line",
-      "hostOfflineDetail": "Verifique se o computador não está suspenso, se o Orca está em execução e se você entrou na sua conta",
+      "hostOfflineDetail": "Verifique se o computador não está suspenso, se o Uika está em execução e se você entrou na sua conta",
       "labelWithHint": "{{label}} — {{hint}}",
       "pairingInvalid": "Pareamento inválido — pareie novamente com seu desktop",
       "relayAccessRefreshDetail": "Conecte-se uma vez na mesma rede que {{host}} para renovar o acesso ao Relay. Se o Relay continuar recusando, pareie novamente",
@@ -2080,7 +2080,7 @@
       "relayAccessRefused": "O Relay recusou o acesso para {{host}}",
       "relayConnectFailed": "Não foi possível conectar via Relay",
       "relayUnreachable": "Não foi possível acessar o Relay",
-      "signInDetail": "Entre no Orca no seu desktop para se reconectar",
+      "signInDetail": "Entre no Uika no seu desktop para se reconectar",
       "signInRequired": "Login necessário em {{host}}",
       "tailscaleHint": "verifique o Tailscale"
     },
@@ -2124,7 +2124,7 @@
         "reconnecting": "Reconectando",
         "authFailed": "Precisa parear novamente"
       },
-      "sendReport": "Enviar relatório ao Orca",
+      "sendReport": "Enviar relatório ao Uika",
       "sendHint": "Dados sensíveis ocultados: sem conteúdo do terminal nem credenciais.",
       "connectionLog": "Log de conexão",
       "pickComputer": "Log de conexão de {{name}}, escolher computador",
@@ -2151,25 +2151,25 @@
       "title": "Atualizações de espaços de trabalho"
     },
     "troubleshootCommonIssues": {
-      "allowNotifications": "Verifique se as configurações do sistema permitem notificações do Orca e se o modo Foco ou Não Perturbe está desativado.",
+      "allowNotifications": "Verifique se as configurações do sistema permitem notificações do Uika e se o modo Foco ou Não Perturbe está desativado.",
       "checkTailnet": "Verifique se o desktop está fora do modo de suspensão e aparece como conectado na sua tailnet.",
       "disableVpn": "Desative essa VPN ou ative o tunelamento dividido / \"Permitir LAN\".",
       "notificationsIssue": "As notificações não chegam",
       "wifiIssue": "Fora da mesma rede Wi-Fi",
-      "desktopIssue": "O Orca não está em execução no computador",
+      "desktopIssue": "O Uika não está em execução no computador",
       "timeoutIssue": "A conexão excede o tempo limite",
       "tailscaleIssue": "O Tailscale não consegue acessar o computador",
       "vpnIssue": "Outra VPN está ativada",
       "firewallIssue": "A porta {{port}} está bloqueada",
       "linuxFirewall": "Linux: sudo ufw allow {{port}}",
       "keepTailscaleOn": "Hosts com endereços como 100.x.x.x ou *.ts.net se conectam via Tailscale — mantenha-o ATIVADO.",
-      "macosFirewall": "macOS: Ajustes do Sistema → Rede → Firewall — permita o Orca.",
+      "macosFirewall": "macOS: Ajustes do Sistema → Rede → Firewall — permita o Uika.",
       "notificationNetwork": "Tente usar os dados móveis ou outra rede Wi-Fi. Se os alertas chegarem após a troca, sua rede pode estar atrasando a entrega.",
-      "openDesktop": "O Orca precisa estar aberto no seu desktop para aceitar conexões.",
+      "openDesktop": "O Uika precisa estar aberto no seu desktop para aceitar conexões.",
       "pairAfterUpdate": "Após uma atualização, pode ser necessário parear novamente usando um código QR.",
       "reconnectWifi": "Tente reconectar o Wi-Fi nos dois dispositivos.",
       "restartBothApps": "Reinicie os dois apps se os erros de tempo limite persistirem.",
-      "restartDesktop": "Tente reiniciar o Orca — o servidor de conexão com o celular inicia junto com o app.",
+      "restartDesktop": "Tente reiniciar o Uika — o servidor de conexão com o celular inicia junto com o app.",
       "restartTailscale": "O iOS e o Android podem travar o túnel sem aviso: desative e reative o Tailscale no app Tailscale.",
       "restrictedNetwork": "Redes corporativas ou escolares podem bloquear P2P — tente usar um ponto de acesso pessoal.",
       "retryHost": "Volte à lista de hosts e toque no seu host para tentar novamente.",
@@ -2178,7 +2178,7 @@
       "updateTailscale": "Atualize o app Tailscale — as versões recentes corrigem falhas de reconexão.",
       "vpnRouting": "VPNs diferentes do Tailscale podem rotear o tráfego local por um servidor remoto.",
       "wifiSignal": "Verifique a intensidade do sinal Wi-Fi no seu celular.",
-      "windowsFirewall": "Windows: Firewall do Windows Defender → Permitir um aplicativo — habilite o Orca para redes privadas."
+      "windowsFirewall": "Windows: Firewall do Windows Defender → Permitir um aplicativo — habilite o Uika para redes privadas."
     },
     "troubleshootView": {
       "commonIssues": "Problemas comuns",
@@ -2255,15 +2255,15 @@
   },
   "dictation": {
     "setup": {
-      "alreadyActive": "O ditado já está em uso no computador ou em outro celular. Atualize o Orca no computador para ditar em vários dispositivos ao mesmo tempo.",
+      "alreadyActive": "O ditado já está em uso no computador ou em outro celular. Atualize o Uika no computador para ditar em vários dispositivos ao mesmo tempo.",
       "cloudModelNeedsKey": "Requer uma chave da OpenAI",
       "deleteFailed": "Falha ao excluir o modelo",
-      "desktopUpdateRequired": "Atualize o app Orca no desktop pareado para usar as configurações de voz do celular.",
+      "desktopUpdateRequired": "Atualize o app Uika no desktop pareado para usar as configurações de voz do celular.",
       "downloadFailed": "Falha ao iniciar o download",
       "loadFailed": "Falha ao carregar os modelos de ditado",
       "modelBusy": "Outro dispositivo está ditando com um modelo de voz diferente. Tente de novo quando ele terminar.",
       "repairRequired": "Pareie este celular novamente com o computador para usar o ditado.",
-      "serverUpdateRequired": "Atualize o Orca neste servidor para usar o ditado por voz.",
+      "serverUpdateRequired": "Atualize o Uika neste servidor para usar o ditado por voz.",
       "sessionLimit": "Há dispositivos demais ditando neste computador. Tente de novo quando um deles terminar.",
       "sessionLost": "O ditado perdeu a conexão com o computador. Tente novamente.",
       "updateFailed": "Falha ao atualizar as configurações de ditado"
@@ -2377,7 +2377,7 @@
       "share": "Compartilhar",
       "shareFailed": "Não foi possível compartilhar {{name}}",
       "shareTooLarge": "Arquivos maiores que 256 MB não podem ser compartilhados pelo celular",
-      "shareHostOutdated": "Atualize o Orca onde este workspace é executado para compartilhar arquivos",
+      "shareHostOutdated": "Atualize o Uika onde este workspace é executado para compartilhar arquivos",
       "uploadHere": "Enviar para cá",
       "uploadFiles": "Enviar arquivos",
       "noFreeCopyName": "Nenhum nome livre para uma cópia de {{name}}"
@@ -2492,7 +2492,7 @@
       "open": "Abrir PDF",
       "openFailed": "Não foi possível abrir este PDF",
       "opening": "Abrindo PDF…",
-      "updateRequired": "Atualize o Orca Mobile para abrir PDFs",
+      "updateRequired": "Atualize o Uika Mobile para abrir PDFs",
       "needsNewerOrca": "Abrir PDFs requer uma versão mais recente."
     },
     "unsavedEditsOffer": {
@@ -2509,14 +2509,14 @@
   },
   "home": {
     "appUpdateCard": {
-      "dismissAccessibilityLabel": "Descartar atualização do Orca {{version}}",
-      "title": "Orca {{version}} está disponível",
-      "updateAccessibilityLabel": "Orca {{version}} está disponível, toque para atualizar",
+      "dismissAccessibilityLabel": "Descartar atualização do Uika {{version}}",
+      "title": "Uika {{version}} está disponível",
+      "updateAccessibilityLabel": "Uika {{version}} está disponível, toque para atualizar",
       "update": "Atualizar"
     },
     "emptyState": {
       "connectComputer": "Conecte seu computador",
-      "openSettingsMobile": "Abra o Orca no seu computador e vá em Configurações → Mobile."
+      "openSettingsMobile": "Abra o Uika no seu computador e vá em Configurações → Mobile."
     },
     "automationsTab": {
       "connectDesktop": "Conecte {{desktop}} para ver e executar automações.",
@@ -2578,10 +2578,10 @@
     "bots": {
       "noBotsTitle": "Ainda não há bots",
       "seeAll": "Ver todos os bots",
-      "offOneBody": "Para ativá-los, abra o Orca em {{host}} e vá em Configurações › Bots › Ativar bots.",
-      "offServerBody": "Para ativá-los, abra o Orca em {{desktop}} e vá em Configurações › Bots › Ativar bots em {{host}}.",
+      "offOneBody": "Para ativá-los, abra o Uika em {{host}} e vá em Configurações › Bots › Ativar bots.",
+      "offServerBody": "Para ativá-los, abra o Uika em {{desktop}} e vá em Configurações › Bots › Ativar bots em {{host}}.",
       "offManyTitle": "Os bots estão desativados nos seus computadores",
-      "offManyBody": "Para ativá-los, abra o Orca em cada computador e vá em Configurações › Bots › Ativar bots.",
+      "offManyBody": "Para ativá-los, abra o Uika em cada computador e vá em Configurações › Bots › Ativar bots.",
       "waits": {
         "questions_one": "{{count}} pergunta",
         "questions_many": "{{count}} perguntas",
@@ -2630,14 +2630,14 @@
       "connectionPreview": "Conecta a {{endpoint}}",
       "updateStepsServiceManager": "Atualize-o pelo gerenciador de pacotes ou pelo gerenciador de serviços.",
       "updateStepsSourceCheckout": "Atualize-o a partir do seu checkout de origem.",
-      "updateStepsServer": "Atualize o Orca no servidor e depois reinicie-o.",
-      "orcaVersion": "Versão do Orca",
+      "updateStepsServer": "Atualize o Uika no servidor e depois reinicie-o.",
+      "orcaVersion": "Versão do Uika",
       "computerNotFound": "Este computador não está na lista deste celular.",
       "goBack": "Voltar",
       "name": "Nome",
       "editComputer": "Editar host",
       "removeComputer": "Remover host",
-      "updateStepsDesktop": "No computador, abra o Orca e verifique se há atualizações.",
+      "updateStepsDesktop": "No computador, abra o Uika e verifique se há atualizações.",
       "computerRemoved": "Este host foi removido deste celular.",
       "couldNotLoad": "Falha ao carregar o host.",
       "couldNotSave": "Falha ao salvar o host.",
@@ -2662,17 +2662,17 @@
       "title": "Atualizações",
       "updateAll": "Atualizar todos",
       "doneNote": "Os itens atualizados saem da lista na próxima vez que você abrir esta tela.",
-      "orca": "Orca",
+      "orca": "Uika",
       "updatingTo": "Atualizando para {{version}}…",
       "hide": "Ocultar",
       "version": "Versão",
-      "updateOrca": "Atualizar o Orca",
-      "restarting": "Reiniciando o Orca em {{host}}…",
+      "updateOrca": "Atualizar o Uika",
+      "restarting": "Reiniciando o Uika em {{host}}…",
       "notBack": "{{host}} ainda não voltou",
       "mayStillInstall": "A instalação ainda pode estar em andamento.",
       "checkAgain": "Verificar novamente",
       "couldntUpdate": "Não foi possível atualizar",
-      "restartOrca": "Reiniciar o Orca",
+      "restartOrca": "Reiniciar o Uika",
       "downloading": "Baixando",
       "percent": "{{percent}}%",
       "download": "Baixar",
@@ -2682,7 +2682,7 @@
       "failedDownload": "O download foi interrompido.",
       "failedTimeout": "O computador parou de responder sobre a atualização.",
       "failedOffline": "A conexão com o computador foi perdida.",
-      "impactUnknown": "Não foi possível verificar o que está em execução lá. Os agentes e terminais que o próprio Orca executa serão interrompidos.",
+      "impactUnknown": "Não foi possível verificar o que está em execução lá. Os agentes e terminais que o próprio Uika executa serão interrompidos.",
       "willRestart": "Serão reiniciados",
       "moreRestart": "Mais {{number}}",
       "sshTerminal": "Terminal SSH",
@@ -2694,10 +2694,10 @@
       "updateComputerFirst": "Atualize {{computer}} primeiro"
     },
     "updateNotice": {
-      "toast": "Requer um Orca mais recente em {{host}}",
+      "toast": "Requer um Uika mais recente em {{host}}",
       "update": "Atualizar",
       "howToUpdate": "Como atualizar",
-      "title": "Atualize o Orca em {{host}}"
+      "title": "Atualize o Uika em {{host}}"
     }
   },
   "hostScreen": {
@@ -2737,12 +2737,12 @@
       "ignoredNamesCount": "{{names}} +{{value0}}",
       "ignoredUnchecked": "Não foi possível verificar completamente os arquivos ignorados",
       "removeTitle": "Remover Espaço de Trabalho",
-      "removeFolderMessage": "Remover \"{{name}}\" do Orca? A pasta no disco será mantida."
+      "removeFolderMessage": "Remover \"{{name}}\" do Uika? A pasta no disco será mantida."
     },
     "hostScreenOverlays": {
       "deleteConfirmMessage": "Excluir \"{{name}}\" ({{branch}})?",
-      "deleteDestroysEnvironment": "Isto também destrói o ambiente \"{{environment}}\" que o Orca criou para ele, com as alterações não confirmadas e os terminais em execução nele.",
-      "deleteKeepsEnvironment": "O ambiente \"{{environment}}\" que o Orca criou para ele continua em execução: a receita não tem um passo de destruição.",
+      "deleteDestroysEnvironment": "Isto também destrói o ambiente \"{{environment}}\" que o Uika criou para ele, com as alterações não confirmadas e os terminais em execução nele.",
+      "deleteKeepsEnvironment": "O ambiente \"{{environment}}\" que o Uika criou para ele continua em execução: a receita não tem um passo de destruição.",
       "pin": "Fixar",
       "removeHost": "Remover host",
       "removeHostMessage": "Remover \"{{name}}\"? Você pode parear novamente mais tarde.",
@@ -2766,7 +2766,7 @@
       "closed": "Fechado",
       "createdByAutomation": "Criado por automação",
       "createdByNamedAutomation": "Criado pela automação “{{name}}”",
-      "createdFromCli": "Criado via Orca CLI",
+      "createdFromCli": "Criado via Uika CLI",
       "draft": "Rascunho",
       "merged": "Mergeado",
       "openLink": "Abrir {{label}}",
@@ -2858,7 +2858,7 @@
       "hostNotFound": "Host não encontrado"
     },
     "serverOwnPairing": {
-      "updateDesktop": "Atualize o Orca em {{desktop}} para manter {{server}} acessível.",
+      "updateDesktop": "Atualize o Uika em {{desktop}} para manter {{server}} acessível.",
       "failed": "Não foi possível acessar {{server}}. Tente novamente enquanto {{desktop}} estiver ativo.",
       "thisServer": "este servidor",
       "keepReachable": "Manter {{server}} acessível",
@@ -2891,7 +2891,7 @@
       "loading": "Carregando"
     },
     "createdSetupReview": {
-      "hostUnsupported": "Aprovado. Atualize o Orca no host do espaço de trabalho para executar a configuração em um espaço de trabalho existente.",
+      "hostUnsupported": "Aprovado. Atualize o Uika no host do espaço de trabalho para executar a configuração em um espaço de trabalho existente.",
       "changedAgain": "A configuração não foi executada: o orca.yaml deste espaço de trabalho mudou novamente desde a sua revisão.",
       "runFailed": "Não foi possível iniciar a configuração."
     },
@@ -2904,7 +2904,7 @@
   "notifications": {
     "desktopChannel": {
       "name": "Notificações do desktop",
-      "silentName": "Notificações silenciosas do Orca"
+      "silentName": "Notificações silenciosas do Uika"
     },
     "notificationDeliverySection": {
       "sound": "Som de notificação",
@@ -2933,7 +2933,7 @@
       "sessionViewTitle": "Como as sessões devem ser abertas?",
       "skipNotifications": "Pular notificações por enquanto",
       "sessionViewLine": "Você pode mudar isso a qualquer momento em Configurações → Chat.",
-      "notificationsLine": "O serviço de notificações push do Orca avisa este celular quando um agente termina ou precisa de você enquanto seu computador está inativo.",
+      "notificationsLine": "O serviço de notificações push do Uika avisa este celular quando um agente termina ou precisa de você enquanto seu computador está inativo.",
       "useChatUi": "Usar interface de chat"
     }
   },
@@ -3341,8 +3341,8 @@
     },
     "aiVaultResumePreparation": {
       "openInChat": "Esta conversa de {{agent}} está aberta em um chat. Atualize o Histórico de sessões para abri-la.",
-      "ownershipUnknown": "O Orca não conseguiu confirmar quem é o proprietário desta conversa de {{agent}}. Atualize o Histórico de sessões e tente novamente.",
-      "preparationRefused": "O Orca não conseguiu preparar esta conversa do {{agent}}. Inicie um novo chat para continuar.",
+      "ownershipUnknown": "O Uika não conseguiu confirmar quem é o proprietário desta conversa de {{agent}}. Atualize o Histórico de sessões e tente novamente.",
+      "preparationRefused": "O Uika não conseguiu preparar esta conversa do {{agent}}. Inicie um novo chat para continuar.",
       "prepareFailed": "Não foi possível preparar esta sessão legada do Codex. Tente retomar novamente."
     },
     "backgroundTask": {
@@ -3480,7 +3480,7 @@
       "forkOriginalLatestOnly": "{{agent}} só consegue fazer fork da resposta mais recente no chat original. Abra esse chat e faça o fork da resposta mais recente quando ela terminar.",
       "forkOriginalLatestOnlyNamed": "{{agent}} só consegue fazer fork da resposta mais recente em \"{{detail}}\". Abra esse chat e faça o fork da resposta mais recente quando ela terminar.",
       "accountSwitchInProgress": "A configuração de {{agent}} está sendo alterada neste host. Tente novamente quando terminar.",
-      "agentCommandNotRunnable": "O Comando de {{agent}} em Configurações → Agentes deve ser o caminho ou nome de um programa que o Orca possa encontrar, sem argumentos nem variáveis. Altere-o ou redefina-o.",
+      "agentCommandNotRunnable": "O Comando de {{agent}} em Configurações → Agentes deve ser o caminho ou nome de um programa que o Uika possa encontrar, sem argumentos nem variáveis. Altere-o ou redefina-o.",
       "agentCommandFailed": "O Comando do {{agent}} em Configurações → Agentes não iniciou o {{agent}}: {{detail}}. Altere ou redefina o comando.",
       "agentCommandNotSignedIn": "Entre na conta de {{agent}} com `{{loginCommand}}` no computador que executa este chat.",
       "agentNotSignedIn": "Entre na conta de {{agent}}.",
@@ -3542,16 +3542,16 @@
       "emptyMessage": "Esta mensagem está vazia, por isso não foi enviada.",
       "fullAccessAsRoot": "{{agent}} não usará Acesso total enquanto for executado como root. Escolha outra permissão para {{agent}} em Configurações → Agentes para o computador que executa este chat e inicie um novo chat.",
       "botToolsNeedStatusHooks": "Os bots do {{agent}} precisam dos Hooks de status do agente: é por eles que as ferramentas de um bot agem como o bot. Ative-os para o {{agent}} em Configurações → Agentes e depois inicie um novo chat.",
-      "botToolsGatewayOutdated": "O gateway do {{agent}} ainda está executando uma versão antiga do plugin do Orca, então as ferramentas deste bot não podem agir como o bot. Execute `hermes gateway stop` e depois inicie um novo chat.",
+      "botToolsGatewayOutdated": "O gateway do {{agent}} ainda está executando uma versão antiga do plugin do Uika, então as ferramentas deste bot não podem agir como o bot. Execute `hermes gateway stop` e depois inicie um novo chat.",
       "historyInOtherAccount": "O histórico deste chat está em outra conta do Claude. Volte para essa conta para continuar.",
       "historyTooLarge": "O histórico desta conversa é grande demais para ser restaurado aqui.",
-      "hostFault": "O Orca encontrou um problema, por isso isto não foi concluído.",
-      "hostFaultTryAgain": "O Orca encontrou um problema, por isso isto não foi concluído. Tente novamente.",
-      "hostRestarted": "O Orca reiniciou antes de esta mensagem ser enviada.",
-      "hostStopped": "{{agent}} não terminou de iniciar, por isso o Orca o parou.",
+      "hostFault": "O Uika encontrou um problema, por isso isto não foi concluído.",
+      "hostFaultTryAgain": "O Uika encontrou um problema, por isso isto não foi concluído. Tente novamente.",
+      "hostRestarted": "O Uika reiniciou antes de esta mensagem ser enviada.",
+      "hostStopped": "{{agent}} não terminou de iniciar, por isso o Uika o parou.",
       "interactiveAgentNotSignedIn": "Entre na conta de {{agent}} executando `{{loginCommand}}` e usando `{{slashCommand}}` no computador que executa este chat.",
       "launchFolderMissing": "A pasta em que este chat foi executado não existe mais. Restaure-a para continuar este chat.",
-      "launchPreparationFailed": "O Orca não conseguiu preparar a inicialização de {{agent}} no computador que executa este chat.",
+      "launchPreparationFailed": "O Uika não conseguiu preparar a inicialização de {{agent}} no computador que executa este chat.",
       "managedAccountEnvOverride": "Esta inicialização do Claude define suas próprias variáveis de login da Anthropic. Remova-as para usar uma conta gerenciada do Claude.",
       "managedAccountUnsupported": "Embora uma conta do Claude tenha sido adicionada no WSL, os chats do Claude precisam de uma conta do Claude no Windows.",
       "modelUnavailable": "{{agent}} não conseguiu usar {{detail}}. Selecione outro modelo e envie novamente.",
@@ -3584,7 +3584,7 @@
       "quitTerminalAgent": "Encerre esse agente para continuar o chat aqui.",
       "runCommandAgain": "Execute /{{command}} novamente.",
       "runCommandWhenDone": "Execute /{{command}} quando terminar.",
-      "runtimeNotInstalled": "{{agent}} não está instalado no computador que executa este chat. Instale-o pelo chat em uma versão atual do Orca.",
+      "runtimeNotInstalled": "{{agent}} não está instalado no computador que executa este chat. Instale-o pelo chat em uma versão atual do Uika.",
       "sendAgainToTryOnceMore": "Envie sua mensagem novamente para fazer outra tentativa.",
       "sendToTryAgain": "Envie sua mensagem para tentar novamente.",
       "sessionNotRestored": "{{agent}} não conseguiu reabrir sua sessão anterior, por isso este chat continua em uma nova sessão. {{agent}} não se lembra das mensagens anteriores.",
@@ -3609,7 +3609,7 @@
       "usageLimitWindowWeeklyModel": "uso semanal do modelo",
       "waitForBackgroundTasks": "Aguarde a conclusão das tarefas em segundo plano.",
       "waitForStart": "Aguarde o agente terminar de iniciar.",
-      "writeFailed": "O Orca não conseguiu repassar esta mensagem ao agente, por isso ela não foi enviada.",
+      "writeFailed": "O Uika não conseguiu repassar esta mensagem ao agente, por isso ela não foi enviada.",
       "pluginInputRequired": "{{agent}} parou porque o plugin \"{{plugin}}\" está aguardando uma entrada em um painel de terminal. Desative o plugin para sessões de chat ou execute a tarefa em um terminal {{agent}}.",
       "unconfirmed": "Não foi possível confirmar se isto foi enviado. Não foi reenviado."
     },
@@ -3889,7 +3889,7 @@
     },
     "useCloseActions": {
       "closeFailed": "Não foi possível fechar a aba. Tente novamente.",
-      "closeFailedDesktopNotReady": "Não foi possível fechar a aba. O Orca ainda está carregando no seu computador. Tente novamente em instantes.",
+      "closeFailedDesktopNotReady": "Não foi possível fechar a aba. O Uika ainda está carregando no seu computador. Tente novamente em instantes.",
       "chatNameEmpty": "O nome do chat não pode ficar vazio"
     },
     "useContentCreateActions": {
@@ -3916,7 +3916,7 @@
     "useDiffReviewController": {
       "loadFailed": "Não foi possível carregar a revisão",
       "missingWorktree": "Worktree ausente",
-      "commitMissing": "Atualize o aplicativo Orca para abrir arquivos de commit aqui."
+      "commitMissing": "Atualize o aplicativo Uika para abrir arquivos de commit aqui."
     },
     "useDiffReviewDiffLoading": {
       "loadFailed": "Não foi possível carregar o diff"
@@ -3993,7 +3993,7 @@
       "liveInputInterrupted": "A entrada ao vivo foi interrompida. O campo foi limpo; verifique o terminal antes de continuar."
     },
     "useStartup": {
-      "wakeAgents": "Abra o Orca no host para ativar os agentes suspensos."
+      "wakeAgents": "Abra o Uika no host para ativar os agentes suspensos."
     },
     "useTerminalCreateActions": {
       "createFailed": "Falha ao criar o terminal",
@@ -4028,10 +4028,10 @@
       "attachmentExpired": "Este anexo expirou.",
       "backgroundTasksRunning": "Ainda há tarefas em segundo plano em execução.",
       "cancelNotSaved": "Não foi possível cancelar esta pergunta ou pedido de aprovação.",
-      "cannotRunHere": "O Orca não pode executar este agente em um chat aqui.",
-      "capacity": "O Orca no computador que executa este chat atingiu um limite de requisições. Atualize o Orca lá e tente novamente.",
-      "chatNotFound": "O Orca não consegue encontrar este chat.",
-      "chatSavedByNewerOrca": "Este chat foi salvo por uma versão mais recente do Orca.",
+      "cannotRunHere": "O Uika não pode executar este agente em um chat aqui.",
+      "capacity": "O Uika no computador que executa este chat atingiu um limite de requisições. Atualize o Uika lá e tente novamente.",
+      "chatNotFound": "O Uika não consegue encontrar este chat.",
+      "chatSavedByNewerOrca": "Este chat foi salvo por uma versão mais recente do Uika.",
       "clearAfterAnswer": "Responda à pergunta ou ao pedido de aprovação do agente e execute /clear.",
       "clearAfterRetry": "Tente enviar sua mensagem anterior novamente e execute /clear.",
       "clearAfterSending": "Sua mensagem anterior ainda está sendo enviada. Execute /clear após o envio.",
@@ -4043,13 +4043,13 @@
       "continuationSuperseded": "Este chat avançou. Confira as mensagens mais recentes antes de continuar.",
       "conversationCleared": "Esta conversa foi limpa.",
       "goalsUnsupported": "Este agente não aceita objetivos.",
-      "historyUnavailable": "O Orca não conseguiu abrir o histórico deste chat agora.",
+      "historyUnavailable": "O Uika não conseguiu abrir o histórico deste chat agora.",
       "diskFull": "O disco do computador que executa este chat está cheio.",
       "freeDiskSpace": "Libere espaço nesse disco e tente novamente.",
       "savedInOtherFolder": "Esta conversa foi salva em outra pasta.",
-      "historyUnreadable": "O Orca não conseguiu ler o histórico salvo deste chat.",
+      "historyUnreadable": "O Uika não conseguiu ler o histórico salvo deste chat.",
       "historyUnusable": "Não foi possível carregar este chat.",
-      "hostReconciling": "O Orca ainda está verificando este chat após reiniciar.",
+      "hostReconciling": "O Uika ainda está verificando este chat após reiniciar.",
       "messageNotSaved": "Não foi possível salvar sua mensagem.",
       "messageTooLarge": "Ela ultrapassa o limite de 256 KB por mensagem.",
       "messagesUnsettled": "Uma mensagem enviada anteriormente ainda não foi confirmada.",
@@ -4066,7 +4066,7 @@
       "notDoneStopTasks": "As tarefas em segundo plano não foram interrompidas.",
       "openCurrentConversation": "Abra a conversa atual para continuar.",
       "optionRejected": "O agente não aceitou esta configuração.",
-      "outcomeUnknown": "O Orca não conseguiu confirmar o que aconteceu. Verifique o chat.",
+      "outcomeUnknown": "O Uika não conseguiu confirmar o que aconteceu. Verifique o chat.",
       "ownerUnproven": "O agente anterior deste chat pode ainda estar em execução.",
       "pendingWork": "Aguarde a conclusão do trabalho e das mensagens pendentes antes de usar este comando.",
       "promptPending": "O agente está aguardando uma resposta a uma pergunta ou pedido de aprovação.",
@@ -4075,14 +4075,14 @@
       "quitTerminalAgent": "Encerre esse agente para continuar o chat aqui.",
       "reattachFile": "Remova-o e anexe-o novamente.",
       "reattachFiles": "Remova-os e anexe-os novamente.",
-      "recordFailed": "O Orca não conseguiu salvar isto no histórico do chat.",
-      "recordUnreadable": "O Orca não conseguiu ler o estado salvo deste chat.",
+      "recordFailed": "O Uika não conseguiu salvar isto no histórico do chat.",
+      "recordUnreadable": "O Uika não conseguiu ler o estado salvo deste chat.",
       "reopenChat": "Reabra o chat para verificar novamente.",
       "restartFailed": "Não foi possível reiniciar o agente.",
       "runClearWhenDone": "Execute /clear quando terminar.",
       "runCompactWhenDone": "Execute /compact quando terminar.",
-      "savedByNewerOrca": "Os chats foram salvos por uma versão mais recente do Orca.",
-      "sendOutcomeLost": "O Orca não conseguiu confirmar que sua mensagem chegou ao agente. Verifique o chat e envie-a novamente, se necessário.",
+      "savedByNewerOrca": "Os chats foram salvos por uma versão mais recente do Uika.",
+      "sendOutcomeLost": "O Uika não conseguiu confirmar que sua mensagem chegou ao agente. Verifique o chat e envie-a novamente, se necessário.",
       "settleEarlierMessage": "Aguarde o envio da sua mensagem anterior ou tente enviá-la novamente.",
       "shortenMessage": "Encurte ou divida a mensagem e envie novamente.",
       "shrinkQueue": "Exclua uma mensagem da fila ou aguarde o envio de uma delas e tente novamente.",
@@ -4091,16 +4091,16 @@
       "tryAgain": "Tente novamente.",
       "tryAgainComposerSend": "Envie-a novamente.",
       "turnActive": "O agente ainda está respondendo.",
-      "unreachable": "O Orca não conseguiu se conectar ao agente.",
-      "unsupported": "Isto exige uma versão mais recente do Orca no computador que executa este chat. Atualize o Orca lá e tente novamente.",
-      "updateOrcaToKeepUsing": "Atualize o Orca para continuar usando-os.",
-      "updateOrcaToOpenChat": "Atualize o Orca para abri-lo.",
+      "unreachable": "O Uika não conseguiu se conectar ao agente.",
+      "unsupported": "Isto exige uma versão mais recente do Uika no computador que executa este chat. Atualize o Uika lá e tente novamente.",
+      "updateOrcaToKeepUsing": "Atualize o Uika para continuar usando-os.",
+      "updateOrcaToOpenChat": "Atualize o Uika para abri-lo.",
       "waitForBackgroundTasks": "Aguarde a conclusão das tarefas em segundo plano.",
       "waitForCommand": "Aguarde a conclusão do /compact ou /clear.",
       "waitForStart": "Aguarde o agente terminar de iniciar.",
       "waitForTurn": "Aguarde o agente terminar de responder ou interrompa-o.",
       "waitMoment": "Aguarde um momento.",
-      "mailOwnerUnconfirmed": "Orca não conseguiu confirmar se esta mensagem ainda se destina a este chat."
+      "mailOwnerUnconfirmed": "Uika não conseguiu confirmar se esta mensagem ainda se destina a este chat."
     },
     "workerAutoClose": {
       "keepOpen": "Manter aberto",
@@ -4150,15 +4150,15 @@
     },
     "structuredOpen": {
       "worktreeDeleted": "A worktree foi excluída.",
-      "projectRemoved": "O projeto foi removido do Orca.",
+      "projectRemoved": "O projeto foi removido do Uika.",
       "folderWorkspaceRemoved": "O espaço de trabalho de pasta foi removido.",
       "goneGeneric": "O chat do agente não está mais neste host, portanto não pode ser reaberto aqui.",
       "unknownGeneric": "Não foi possível encontrar o bate-papo do agente neste host. Reconecte-se ao computador e tente novamente.",
-      "unsupportedGeneric": "O chat do agente não pode ser reaberto até que o Orca seja atualizado.",
+      "unsupportedGeneric": "O chat do agente não pode ser reaberto até que o Uika seja atualizado.",
       "unreachableGeneric": "O chat do agente ainda não está disponível. Tente novamente em alguns instantes.",
       "gone": "O bate-papo de {{agent}} não está mais neste host, portanto não pode ser reaberto aqui.",
       "unknown": "O bate-papo de {{agent}} não foi encontrado neste host. Reconecte-se ao computador e tente novamente.",
-      "unsupported": "O bate-papo de {{agent}} não pode ser reaberto até que o Orca seja atualizado.",
+      "unsupported": "O bate-papo de {{agent}} não pode ser reaberto até que o Uika seja atualizado.",
       "unreachable": "O bate-papo de {{agent}} ainda não está disponível. Tente novamente em alguns instantes.",
       "paneUnavailable": "O painel do agente não está mais disponível."
     },
@@ -4183,7 +4183,7 @@
       "outsideWorkspace": "Este arquivo está fora do espaço de trabalho. Abra-o no computador para visualizá-lo."
     },
     "linkActionSheet": {
-      "openInOrca": "Abrir no navegador do Orca",
+      "openInOrca": "Abrir no navegador do Uika",
       "openInBrowser": "Abrir no navegador do sistema",
       "copyLink": "Copiar link"
     },
@@ -4268,21 +4268,21 @@
       "failed": "Não foi possível continuar no chat. {{detail}}",
       "failedAfterClose": "Não foi possível continuar no chat. {{detail}} A conversa está no Histórico de Agentes.",
       "otherJob": "{{process}} está em execução neste terminal. Encerre-o e continue no chat.",
-      "terminalChanged": "Este terminal mudou enquanto o Orca o verificava. Tente novamente.",
+      "terminalChanged": "Este terminal mudou enquanto o Uika o verificava. Tente novamente.",
       "tryAgain": "Tente novamente.",
       "unavailable": "Os chats do {{agent}} não estão disponíveis neste computador.",
-      "uncheckable": "O Orca não conseguiu verificar o que está em execução neste terminal. Tente novamente.",
-      "unconfirmed": "O Orca não conseguiu confirmar que o chat foi aberto. Verifique suas abas antes de tentar novamente."
+      "uncheckable": "O Uika não conseguiu verificar o que está em execução neste terminal. Tente novamente.",
+      "unconfirmed": "O Uika não conseguiu confirmar que o chat foi aberto. Verifique suas abas antes de tentar novamente."
     }
   },
   "settings": {
     "aboutScreen": {
       "openLinkFailed": "Não foi possível abrir o link. Tente novamente.",
-      "socialProfile": "Orca no X",
-      "sourceCode": "Código-fonte do Orca",
+      "socialProfile": "Uika no X",
+      "sourceCode": "Código-fonte do Uika",
       "tagline": "IDE de código aberto com agentes para quem cria 100x mais",
       "title": "Sobre",
-      "website": "Site do Orca"
+      "website": "Site do Uika"
     },
     "appUpdateSettingsRows": {
       "checkFailed": "Falha ao verificar",
@@ -4301,7 +4301,7 @@
       "lastCheckedMinutes_other": "Última verificação há {{count}} min",
       "neverChecked": "Nunca",
       "upToDate": "Atualizado",
-      "updateToVersion": "Atualizar para o Orca {{version}}"
+      "updateToVersion": "Atualizar para o Uika {{version}}"
     },
     "appearance": {
       "language": {
@@ -4326,7 +4326,7 @@
     },
     "browserSettingsScreen": {
       "askEachTime": "Perguntar sempre",
-      "desktopBrowser": "Navegador do Orca no desktop",
+      "desktopBrowser": "Navegador do Uika no desktop",
       "loadFailed": "Não foi possível carregar as preferências do navegador. Tente novamente.",
       "openLinks": "Abrir links",
       "askHint": "Escolha um navegador ou copie o link",
@@ -4384,15 +4384,15 @@
       "needsNewerOrca": "As notificações neste celular requerem uma versão mais recente."
     },
     "notificationDisplayTest": {
-      "accepted": "O serviço de notificações push do Orca aceitou o teste. Verifique se a notificação chegou.",
+      "accepted": "O serviço de notificações push do Uika aceitou o teste. Verifique se a notificação chegou.",
       "connectDesktop": "Conecte um desktop e tente novamente.",
       "description": "Teste a entrega de notificações push ou uma notificação local quando o push não estiver disponível.",
       "desktopUnreachable": "Não foi possível acessar o desktop. Tente novamente.",
       "loadFailed": "Não foi possível carregar os desktops pareados.",
       "pairDesktop": "Pareie um desktop e tente novamente.",
-      "pushServiceFailed": "Não foi possível enviar pelo serviço de notificações push do Orca. Tente novamente.",
-      "hostClockSkew": "O relógio de {{host}} está {{seconds}} segundos errado, por isso o serviço push do Orca o recusou. Ajuste o relógio para a hora correta e tente novamente.",
-      "hostClockSkewDuration": "O relógio de {{host}} está {{duration}} errado, por isso o serviço push do Orca o recusou. Ajuste o relógio para a hora correta e tente novamente.",
+      "pushServiceFailed": "Não foi possível enviar pelo serviço de notificações push do Uika. Tente novamente.",
+      "hostClockSkew": "O relógio de {{host}} está {{seconds}} segundos errado, por isso o serviço push do Uika o recusou. Ajuste o relógio para a hora correta e tente novamente.",
+      "hostClockSkewDuration": "O relógio de {{host}} está {{duration}} errado, por isso o serviço push do Uika o recusou. Ajuste o relógio para a hora correta e tente novamente.",
       "rateLimited": "Notificações demais. Tente novamente mais tarde.",
       "sendButton": "Enviar Notificação de Teste",
       "sendFailed": "Não foi possível enviar o teste de notificação push.",
@@ -4402,11 +4402,11 @@
       "localTitle": "Notificação de teste",
       "localBody": "Teste de notificação local deste telefone.",
       "localScheduled": "{{reason}} Teste local agendado. Verifique a notificação. Este teste verifica apenas a exibição, não a entrega de alertas dos agentes.",
-      "disabled": "As notificações estão desativadas no Orca. Ative-as e tente novamente.",
+      "disabled": "As notificações estão desativadas no Uika. Ative-as e tente novamente.",
       "osDisabled": "As notificações estão desativadas nas configurações do sistema. Permita-as e tente novamente.",
       "noToken": "Nenhum token push está disponível neste telefone.",
       "registrationPending": "O registro push ainda não está pronto neste computador. Tente novamente em instantes.",
-      "liveFallbackScheduled": "{{reason}} Teste local agendado. Verifique a notificação. Os alertas ao vivo estão disponíveis enquanto o Orca estiver em execução e conectado.",
+      "liveFallbackScheduled": "{{reason}} Teste local agendado. Verifique a notificação. Os alertas ao vivo estão disponíveis enquanto o Uika estiver em execução e conectado.",
       "needsNewerOrca": "As notificações push requerem uma versão mais recente."
     },
     "notificationSettingsScreen": {
@@ -4489,12 +4489,12 @@
         "empty": "Nenhuma mudança ainda."
       },
       "githubStatus": {
-        "notInstalled": "Orca não instalado",
+        "notInstalled": "Uika não instalado",
         "unlinked": "Não vinculado"
       },
       "linearStatus": {
         "unlinked": "Não vinculado",
-        "notInstalled": "Orca não instalado"
+        "notInstalled": "Uika não instalado"
       }
     },
     "sharedLinks": {
@@ -4787,14 +4787,14 @@
       "createFailed": "Não foi possível criar uma worktree em {{repo}}.",
       "loadReposRetry": "Carregar repositórios",
       "setupChoiceTitle": "Tentar novamente sem configuração?",
-      "setupChoiceMessage": "O Orca não conseguiu confirmar a última criação em {{repo}}. Para tentar novamente, é preciso escolher a configuração: a worktree será criada sem executar a configuração do repositório.",
+      "setupChoiceMessage": "O Uika não conseguiu confirmar a última criação em {{repo}}. Para tentar novamente, é preciso escolher a configuração: a worktree será criada sem executar a configuração do repositório.",
       "setupChoiceSkip": "Tentar novamente sem configuração",
       "checking": "Uma worktree de {{repo}} pode já ter sido criada. Verificando a pasta…"
     },
     "prCreate": {
       "authRequired": "Autentique-se antes de criar um {{reviewLabel}}.",
       "baseNotOnRemote": "Faça push da branch base antes de criar um {{reviewLabel}}.",
-      "createdNotRefreshed": "{{titleLabel}} criado, mas o Orca ainda não conseguiu atualizá-lo.",
+      "createdNotRefreshed": "{{titleLabel}} criado, mas o Uika ainda não conseguiu atualizá-lo.",
       "defaultBranch": "Mude para uma branch de funcionalidade antes de criar um {{reviewLabel}}.",
       "detachedHead": "Faça checkout de uma branch antes de criar um {{reviewLabel}}.",
       "dirty": "Faça commit das alterações antes de criar um {{reviewLabel}}.",
@@ -4802,7 +4802,7 @@
       "existingNumber": "{{titleLabel}} #{{number}} já está aberto.",
       "existingReview": "Já existe um(a) {{reviewLabel}} para esta branch.",
       "forkHeadUnsupported": "Não há suporte à criação de um {{reviewLabel}} a partir deste fork.",
-      "lookupUnconfirmed": "O Orca não conseguiu confirmar se esta branch já tem um {{reviewLabel}}. Tente novamente em instantes.",
+      "lookupUnconfirmed": "O Uika não conseguiu confirmar se esta branch já tem um {{reviewLabel}}. Tente novamente em instantes.",
       "needsSync": "Sincronize esta branch antes de criar um {{reviewLabel}}.",
       "noUpstream": "Publique os commits antes de criar um {{reviewLabel}}.",
       "notReady": "Esta branch ainda não está pronta para um {{reviewLabel}}.",
@@ -4958,7 +4958,7 @@
       "kimiSessionNotFound": "Kimi não encontrou a sessão solicitada. Use uma sessão existente ou inicie uma nova.",
       "kimiSessionOccupied": "Kimi não pôde usar esta sessão porque ela está ativa em outro cliente. Pare a sessão nesse cliente ou saia dele e tente novamente.",
       "kimiSessionOtherDirectory": "Esta sessão do Kimi pertence a outro diretório. Retome-a lá ou use uma sessão criada para este espaço de trabalho.",
-      "kimiUnreadableOutput": "Kimi retornou uma saída que o Orca não conseguiu ler. Tente novamente.",
+      "kimiUnreadableOutput": "Kimi retornou uma saída que o Uika não conseguiu ler. Tente novamente.",
       "noBranchChanges": "Não há alterações na branch para resumir.",
       "noModelForAgent": "Nenhum modelo está disponível para {{label}}.",
       "noStagedChanges": "Não há alterações no stage para resumir.",
@@ -4979,7 +4979,7 @@
       "sourceControlCustomCommandEmpty": "O comando personalizado está vazio. Adicione um em Configurações -> Git -> IA de Controle de Versão.",
       "stagedChangesReadFailed": "Não foi possível ler as alterações no stage.",
       "timedOut": "A geração excedeu o tempo limite de {{seconds}} s.",
-      "windowsBatchUnsafeArguments": "{{label}} é executado por um script em lote do Windows que não aceita o prompt de várias linhas como argumento. Em Configurações, indique o executável do agente ou use um comando personalizado sem {prompt} para que o Orca envie o prompt pelo stdin."
+      "windowsBatchUnsafeArguments": "{{label}} é executado por um script em lote do Windows que não aceita o prompt de várias linhas como argumento. Em Configurações, indique o executável do agente ou use um comando personalizado sem {prompt} para que o Uika envie o prompt pelo stdin."
     },
     "useMobileCommitFailureRecovery": {
       "launchFailed": "Falha ao iniciar o agente"
@@ -4993,7 +4993,7 @@
       "commitFailed": "Falha no commit"
     },
     "conflictActions": {
-      "needsNewerHost": "Atualize o Orca no computador que executa este espaço de trabalho para resolver conflitos de mesclagem pelo celular.",
+      "needsNewerHost": "Atualize o Uika no computador que executa este espaço de trabalho para resolver conflitos de mesclagem pelo celular.",
       "markResolved": "Marcar como resolvido",
       "keepFile": "Manter arquivo",
       "keepDeletion": "Manter exclusão",
@@ -5152,7 +5152,7 @@
       "searchProjects": "Buscar projetos",
       "subtitle": "Selecione uma visualização de projeto para a página Tarefas.",
       "title": "GitHub Projects",
-      "unsupportedLayout": "O Orca ainda não oferece suporte a este layout de projeto do GitHub.",
+      "unsupportedLayout": "O Uika ainda não oferece suporte a este layout de projeto do GitHub.",
       "view": "Visualização do projeto"
     },
     "githubViewControls": {
@@ -5340,7 +5340,7 @@
       "show": "Mostrar"
     },
     "projectDetailDrawer": {
-      "addRepositoryFromDesktop": "{{repository}} não foi adicionado ao Orca. Adicione este repositório pelo app desktop e depois atualize Tarefas no celular.",
+      "addRepositoryFromDesktop": "{{repository}} não foi adicionado ao Uika. Adicione este repositório pelo app desktop e depois atualize Tarefas no celular.",
       "clearType": "Limpar tipo",
       "closeItem": "Fechar item",
       "copyGitHubLink": "Copiar link do GitHub",
@@ -5351,7 +5351,7 @@
       "issueType": "Tipo de issue",
       "loadingIssueTypes": "Carregando tipos de issue…",
       "mergePullRequest": "Fazer merge do pull request",
-      "mergeRepositoryRequirement": "Para fazer merge, este repositório precisa estar no Orca.",
+      "mergeRepositoryRequirement": "Para fazer merge, este repositório precisa estar no Uika.",
       "noIssueTypes": "Nenhum tipo de issue configurado para este repositório.",
       "noType": "Sem tipo",
       "openInGitHub": "Abrir no GitHub",
@@ -5359,11 +5359,11 @@
       "projectSubtitle": "Projeto do GitHub · {{repository}}{{itemNumber}}",
       "pullRequest": "Pull request",
       "reopenItem": "Reabrir item",
-      "repositoryNotInOrca": "Repositório não está no Orca",
+      "repositoryNotInOrca": "Repositório não está no Uika",
       "status": "Status",
       "type": "Tipo",
       "workspaceCreationRequirement": "Espaços de trabalho só podem ser criados a partir de issues e pull requests do GitHub.",
-      "notInOrca": "Não está no Orca",
+      "notInOrca": "Não está no Uika",
       "cloneTo": "Clonar em {{host}}",
       "chooseItsFolder": "Escolher a pasta…"
     },
@@ -5635,7 +5635,7 @@
       "storageHint": "Seu token fica armazenado neste host, criptografado quando o sistema operacional permite.",
       "createToken": "Criar um token de API",
       "failed": "Falha na conexão",
-      "serverNeedsUpdate": "Este servidor precisa de uma atualização do Orca primeiro. Conecte o Jira pelo Orca para desktop."
+      "serverNeedsUpdate": "Este servidor precisa de uma atualização do Uika primeiro. Conecte o Jira pelo Uika para desktop."
     },
     "github": {
       "needsNewerOrca": "Editar itens do GitHub requer uma versão mais recente.",
@@ -5700,13 +5700,13 @@
       "downloadingLatestApp": "Baixando a versão mais recente do app",
       "hostProfileUnreadable": "Não foi possível ler os dados deste host no seu dispositivo. Tente novamente.",
       "isolationUnavailable": "O WebView deste dispositivo é antigo demais para abrir o espaço de trabalho com segurança.",
-      "isolationUnavailableAndroid": "O Orca precisa do Android System WebView ou do Chrome 99 ou mais recente. Atualize-o pela Play Store ou escolha uma versão mais recente em Opções do desenvolvedor > Implementação do WebView.",
+      "isolationUnavailableAndroid": "O Uika precisa do Android System WebView ou do Chrome 99 ou mais recente. Atualize-o pela Play Store ou escolha uma versão mais recente em Opções do desenvolvedor > Implementação do WebView.",
       "webViewInUse": "Este dispositivo tem {{name}} {{version}}.",
       "openingWorkspace": "Abrindo espaço de trabalho",
       "renderProcessGone": "O espaço de trabalho parou de responder.",
       "statusUnreadable": "Não foi possível ler o status deste host. Volte e abra-o novamente.",
       "tryAgain": "Tentar novamente",
-      "sameBuildFailed": "Seu computador ainda está fornecendo o mesmo build do app. Atualize o Orca no seu computador ou verifique o diagnóstico.",
+      "sameBuildFailed": "Seu computador ainda está fornecendo o mesmo build do app. Atualize o Uika no seu computador ou verifique o diagnóstico.",
       "generationUnreadableDetail": "Não foi possível ler os arquivos em cache do app.",
       "pageFaultDetail": "O app encontrou um erro ao abrir.",
       "documentLoadTimeoutDetail": "O app demorou demais para carregar.",
@@ -5715,16 +5715,16 @@
       "diagnostics": "Diagnóstico"
     },
     "pageRouteUnavailable": {
-      "updateTitle": "Atualize o Orca",
-      "updateMessage": "Esta tela precisa de uma versão mais recente do Orca no seu celular ou em {{host}}.",
-      "updateMessageNoHost": "Esta tela precisa de uma versão mais recente do Orca.",
+      "updateTitle": "Atualize o Uika",
+      "updateMessage": "Esta tela precisa de uma versão mais recente do Uika no seu celular ou em {{host}}.",
+      "updateMessageNoHost": "Esta tela precisa de uma versão mais recente do Uika.",
       "serverTitle": "Não foi possível acessar este servidor",
       "serverMessage": "Seu celular não consegue acessar o servidor deste espaço de trabalho via {{host}}."
     },
     "iosTooOld": {
-      "update": "O Orca precisa do iOS {{version}} ou mais recente. Atualize-o em Ajustes > Geral > Atualização de Software.",
-      "cannotUpdate": "O Orca precisa do iOS {{version}} ou mais recente, que este dispositivo não pode instalar.",
-      "noUpdateOffered": "Se nenhuma atualização for oferecida, o Orca não poderá ser executado neste dispositivo."
+      "update": "O Uika precisa do iOS {{version}} ou mais recente. Atualize-o em Ajustes > Geral > Atualização de Software.",
+      "cannotUpdate": "O Uika precisa do iOS {{version}} ou mais recente, que este dispositivo não pode instalar.",
+      "noUpdateOffered": "Se nenhuma atualização for oferecida, o Uika não poderá ser executado neste dispositivo."
     }
   },
   "workspace": {
@@ -5766,12 +5766,12 @@
       "working": "Trabalhando"
     },
     "hostWorkspaceListStates": {
-      "checkHost": "Verifique se o computador não está suspenso e se o Orca está em execução",
+      "checkHost": "Verifique se o computador não está suspenso e se o Uika está em execução",
       "empty": "Nenhum espaço de trabalho",
       "tapPlusToStart": "Toque em + para criar um",
       "loadFailed": "Não foi possível carregar os espaços de trabalho deste host",
       "pairingRefused": "O pareamento foi recusado",
-      "pairAgain": "Pareie novamente pelo Orca no seu computador.",
+      "pairAgain": "Pareie novamente pelo Uika no seu computador.",
       "clearFilters": "Limpar filtros",
       "noFilterMatches": "Nenhum espaço de trabalho corresponde aos filtros",
       "reopen": "Reabrir para atualizar",
@@ -5888,7 +5888,7 @@
       "invalidDestination": "Esse host não está mais disponível nesta instância. Escolha um host e tente novamente.",
       "agentDiscoveryUnavailable": "A descoberta de agentes está indisponível para o host deste projeto. As escolhas salvas são preservadas.",
       "agentVerificationUnavailable": "Este host não pode verificar os agentes deste projeto. Atualize o host e tente novamente.",
-      "hostUnavailable": "As automações estão indisponíveis neste host. Atualize o Orca nesse host e reconecte.",
+      "hostUnavailable": "As automações estão indisponíveis neste host. Atualize o Uika nesse host e reconecte.",
       "hostUnreachable": "Não foi possível acessar este host. Reconecte e atualize para verificar o estado atual.",
       "actionFailed": "Não foi possível concluir esta ação no host. Atualize e tente novamente.",
       "dispatched": "Enviada",
@@ -5968,19 +5968,19 @@
       "workspaceHostAmbiguous": "Seu espaço de trabalho abrange mais de um host, portanto não tem um único proprietário."
     },
     "runFailures": {
-      "noDispatchHost": "Nenhuma janela do Orca estava disponível para iniciar a automação.",
-      "unevaluableSchedule": "O Orca não conseguiu avaliar esta automação e ignorou esta execução.",
+      "noDispatchHost": "Nenhuma janela do Uika estava disponível para iniciar a automação.",
+      "unevaluableSchedule": "O Uika não conseguiu avaliar esta automação e ignorou esta execução.",
       "noRunnableHost": "Esta automação não tem host onde ser executada.",
-      "wslMoveInProgress": "O projeto desta automação está sendo movido para seu host WSL, por isso o Orca ignorou esta execução. As execuções serão retomadas quando a movimentação terminar.",
-      "wslMoveOwnedByHost": "O projeto desta automação agora é executado em seu host WSL, que também executa esta automação. O Orca não executa mais esta cópia local.",
+      "wslMoveInProgress": "O projeto desta automação está sendo movido para seu host WSL, por isso o Uika ignorou esta execução. As execuções serão retomadas quando a movimentação terminar.",
+      "wslMoveOwnedByHost": "O projeto desta automação agora é executado em seu host WSL, que também executa esta automação. O Uika não executa mais esta cópia local.",
       "managedHostServer": "Requer migração para {{host}}",
-      "missedGraceWindow": "Quando o Orca verificou novamente, o período de tolerância para recuperar esta execução perdida já havia expirado.",
+      "missedGraceWindow": "Quando o Uika verificou novamente, o período de tolerância para recuperar esta execução perdida já havia expirado.",
       "targetMissing": "O host da automação não está mais registrado, então esta automação não tem onde ser executada.",
       "targetReplaced": "O host da automação foi removido e registrado novamente, então esta automação precisa ser vinculada novamente antes de poder ser executada.",
-      "workspaceHostAmbiguous": "O espaço de trabalho da automação abrange mais de um host, então o Orca não consegue determinar em qual deles executá-la.",
-      "legacyTwinHosts": "Esta automação foi salva antes de o Orca registrar em qual host ela é executada, e seu projeto está em mais de um host. Abra a automação e escolha o host em que ela deve ser executada.",
+      "workspaceHostAmbiguous": "O espaço de trabalho da automação abrange mais de um host, então o Uika não consegue determinar em qual deles executá-la.",
+      "legacyTwinHosts": "Esta automação foi salva antes de o Uika registrar em qual host ela é executada, e seu projeto está em mais de um host. Abra a automação e escolha o host em que ela deve ser executada.",
       "targetUnavailable": "O destino de execução da automação não está mais disponível.",
-      "remoteSchedulingUnavailable": "O agendamento de automações em servidores remotos ainda não está disponível neste cliente do Orca. Execute esta automação no servidor remoto ou atualize o Orca quando o agendamento remoto persistente estiver disponível.",
+      "remoteSchedulingUnavailable": "O agendamento de automações em servidores remotos ainda não está disponível neste cliente do Uika. Execute esta automação no servidor remoto ou atualize o Uika quando o agendamento remoto persistente estiver disponível.",
       "projectSetupMissing": "O projeto não está mais configurado no host selecionado para a automação.",
       "targetSetupMismatch": "O destino de execução da automação não corresponde mais à configuração do host selecionado para o projeto.",
       "repoUnavailable": "O repositório do host selecionado para a automação não está mais disponível.",
@@ -5991,7 +5991,7 @@
       "hooksReviewBlocked": "O agente está aguardando alguém revisar os hooks novos ou alterados (“Hooks need review”). Abra esta execução e confie neles ou remova-os. As execuções agendadas continuam e serão bem-sucedidas assim que não houver mais nada para revisar.",
       "agentNeverStarted": "O agente da automação nunca foi iniciado após o envio do prompt.",
       "agentNoCompletion": "O agente da automação não informou a conclusão.",
-      "watchTimedOut": "O Orca parou de monitorar esta execução após 6 horas sem um sinal de conclusão.",
+      "watchTimedOut": "O Uika parou de monitorar esta execução após 6 horas sem um sinal de conclusão.",
       "projectSetupState": {
         "notSetUp": "O projeto não está configurado no host selecionado para a automação.",
         "settingUp": "O projeto ainda está sendo configurado no host selecionado para a automação.",
@@ -6000,17 +6000,17 @@
       },
       "wslDistroStopped": "A distribuição WSL {{distro}} está parada, então esta execução agendada não a iniciou. Inicie a distribuição ou use Executar agora; as próximas execuções acontecem enquanto ela estiver em execução.",
       "agentInterrupted": "O agente foi interrompido antes de terminar esta execução.",
-      "botsOff": "Os bots estão desativados nas Configurações, então o Orca pulou esta execução.",
-      "botsOffByTeam": "Os bots foram desativados pela sua equipe, então o Orca ignorou esta execução.",
+      "botsOff": "Os bots estão desativados nas Configurações, então o Uika pulou esta execução.",
+      "botsOffByTeam": "Os bots foram desativados pela sua equipe, então o Uika ignorou esta execução.",
       "botMissing": "O bot com que esta automação é executada não existe mais.",
       "botFolderMissing": "A pasta do bot não está mais disponível.",
-      "botPaused": "{{bot}} está pausado, então o Orca pulou esta execução.",
-      "earlierRunQueued": "Uma execução agendada anterior ainda aguardava para iniciar, então o Orca pulou esta.",
+      "botPaused": "{{bot}} está pausado, então o Uika pulou esta execução.",
+      "earlierRunQueued": "Uma execução agendada anterior ainda aguardava para iniciar, então o Uika pulou esta.",
       "precheckDidNotExit": "A pré-verificação não terminou em {{seconds}} s.",
       "newWorkspaceDidNotStart": "O novo espaço de trabalho e seu agente não iniciaram em {{seconds}} s.",
       "chatDidNotTakeRun": "O chat do agente não recebeu esta execução em {{seconds}} s.",
       "terminalDidNotStart": "O terminal do agente não iniciou em {{seconds}} s.",
-      "runCancelled": "Cancelada antes de o Orca ver a conclusão."
+      "runCancelled": "Cancelada antes de o Uika ver a conclusão."
     },
     "botTarget": {
       "fieldLabel": "Bot ou projeto",
@@ -6164,7 +6164,7 @@
             "cursor": {
               "expired": {
                 "label": "Login expirado",
-                "message": "Execute cursor-agent login em um terminal no computador que executa o Orca e tente consultar o uso novamente."
+                "message": "Execute cursor-agent login em um terminal no computador que executa o Uika e tente consultar o uso novamente."
               }
             },
             "usage": {
@@ -6175,8 +6175,8 @@
             "7ad719c4bf": "Limitado",
             "e740f92596": "Falha ao atualizar",
             "2c35eca8d4": "Não foi possível obter o uso",
-            "d1b7f509ac": "Execute o grok em um terminal no computador que está executando o Orca e espere ele iniciar. Se solicitado, conclua o login e depois tente o uso novamente. Não é necessário enviar uma mensagem de chat.",
-            "a37e8c15d4": "Execute o kimi em um terminal no computador que está executando o Orca e espere ele iniciar, depois tente o uso novamente.",
+            "d1b7f509ac": "Execute o grok em um terminal no computador que está executando o Uika e espere ele iniciar. Se solicitado, conclua o login e depois tente o uso novamente. Não é necessário enviar uma mensagem de chat.",
+            "a37e8c15d4": "Execute o kimi em um terminal no computador que está executando o Uika e espere ele iniciar, depois tente o uso novamente.",
             "3d3c9c0c1f": "O uso do Claude será atualizado após o terminal ativo do Claude renovar suas credenciais.",
             "42fdd4da1d": "O login do Claude está sendo atualizado. As sessões de agente podem continuar conectadas.",
             "c06c1d215d": "Não foi possível atualizar o uso do Claude porque a solicitação de rede falhou.",
@@ -6212,7 +6212,7 @@
           "kimiCredentialsMissingToken": "O arquivo de credenciais do Kimi não tem um token de acesso",
           "kimiQuotaWindowsMissing": "A resposta de uso do Kimi não incluiu as janelas de cota",
           "wslKimiHomeUnavailable": "Diretório home do Kimi no WSL indisponível para {{distro}}",
-          "kimiSessionExpiredLocal": "A sessão do Kimi expirou — execute kimi no computador em que o Orca está rodando e tente consultar o uso novamente.",
+          "kimiSessionExpiredLocal": "A sessão do Kimi expirou — execute kimi no computador em que o Uika está rodando e tente consultar o uso novamente.",
           "kimiSessionExpiredWsl": "A sessão do Kimi expirou — execute kimi dentro do WSL ({{distro}}) e tente consultar o uso novamente.",
           "kimiSessionExpiredWslDefault": "A sessão do Kimi expirou — execute kimi na distribuição padrão do WSL e tente consultar o uso novamente.",
           "kimiUsageUnauthorizedHttp": "Solicitação de uso do Kimi não autorizada (HTTP {{status}})",
@@ -6220,7 +6220,7 @@
           "grokNotSignedIn": "Não conectado ao Grok — execute grok login",
           "grokAuthInvalid": "O arquivo de autenticação do Grok é inválido",
           "grokAuthUnreadable": "Não foi possível ler o arquivo de autenticação do Grok",
-          "grokSignInExpired": "O login do Grok expirou — execute grok no computador que está rodando o Orca e faça login se for solicitado. Não é preciso enviar nenhuma mensagem no chat.",
+          "grokSignInExpired": "O login do Grok expirou — execute grok no computador que está rodando o Uika e faça login se for solicitado. Não é preciso enviar nenhuma mensagem no chat.",
           "grokBillingConfigMissing": "A resposta de cobrança do Grok não incluiu a configuração",
           "grokBillingUsageMissing": "A resposta de cobrança do Grok não incluiu o uso de créditos",
           "grokUsageUnauthorizedHttp": "Solicitação de uso do Grok não autorizada (HTTP {{status}})",
@@ -6344,7 +6344,7 @@
       "clear": "Limpar"
     },
     "activity": {
-      "needsWindow": "Não foi possível atualizar. Abra o Orca em {{desktop}}.",
+      "needsWindow": "Não foi possível atualizar. Abra o Uika em {{desktop}}.",
       "failed": "Não foi possível atualizar a lista de agentes."
     },
     "filterSheet": {
@@ -6360,7 +6360,7 @@
   },
   "bots": {
     "link": {
-      "updateOrca": "Atualize o Orca",
+      "updateOrca": "Atualize o Uika",
       "openRequestFailed": "Não foi possível abrir o pedido",
       "botNotFound": "Bot não encontrado",
       "openOn": "Abrir {{name}} em",
@@ -6368,20 +6368,20 @@
       "pairRequired": "Para abrir este link, emparelhe este telefone com um computador e abra o link novamente.",
       "pairAction": "Emparelhar um computador",
       "openFailed": "Não foi possível abrir este link",
-      "ambiguous": "Este bot está em {{names}}. Abra a conversa no Orca no computador que você quiser.",
-      "ambiguousUnnamed": "Este bot está em mais de um computador. Abra a conversa no Orca no computador que você quiser.",
+      "ambiguous": "Este bot está em {{names}}. Abra a conversa no Uika no computador que você quiser.",
+      "ambiguousUnnamed": "Este bot está em mais de um computador. Abra a conversa no Uika no computador que você quiser.",
       "computer": "seu computador",
-      "updateNeeded": "Atualize o Orca em {{names}} para abrir este link.",
-      "updateNeededUnnamed": "Atualize o Orca no seu computador para abrir este link.",
-      "unreachable": "Não foi possível conectar a {{names}}. Verifique se o Orca está aberto em um deles e tente novamente.",
-      "unreachableUnnamed": "Não foi possível conectar ao seu computador. Verifique se o Orca está aberto nele e tente novamente.",
-      "unreachableUnnamedMany": "Não foi possível conectar aos seus computadores. Verifique se o Orca está aberto em um deles e tente novamente.",
+      "updateNeeded": "Atualize o Uika em {{names}} para abrir este link.",
+      "updateNeededUnnamed": "Atualize o Uika no seu computador para abrir este link.",
+      "unreachable": "Não foi possível conectar a {{names}}. Verifique se o Uika está aberto em um deles e tente novamente.",
+      "unreachableUnnamed": "Não foi possível conectar ao seu computador. Verifique se o Uika está aberto nele e tente novamente.",
+      "unreachableUnnamedMany": "Não foi possível conectar aos seus computadores. Verifique se o Uika está aberto em um deles e tente novamente.",
       "missing": "Nenhum dos seus computadores emparelhados tem este bot.",
       "offline": "{{name}} está offline. Abra o link novamente quando ele se conectar.",
       "offlineUnnamed": "Seu computador está offline. Abra o link novamente quando ele se conectar.",
       "chatOpenFailed": "{{name}} não conseguiu abrir esta conversa. Tente o link novamente.",
       "chatOpenFailedUnnamed": "Seu computador não conseguiu abrir esta conversa. Tente o link novamente.",
-      "unreachableSingle": "Não foi possível conectar a {{name}}. Verifique se o Orca está aberto nele e tente novamente.",
+      "unreachableSingle": "Não foi possível conectar a {{name}}. Verifique se o Uika está aberto nele e tente novamente.",
       "workspaceUnavailable": "O espaço de trabalho desta conversa não está mais disponível em {{name}}.",
       "workspaceUnavailableUnnamed": "O espaço de trabalho desta conversa não está mais disponível no seu computador.",
       "needsNewerOrca": "Abrir este link requer uma versão mais recente."
@@ -6424,8 +6424,8 @@
       "whoCanAsk": "Quem pode pedir",
       "deleteBot": "Excluir bot…",
       "accountChecking": "Verificando…",
-      "signedOut": "Sessão do Orca encerrada",
-      "orcaAccount": "Conta do Orca",
+      "signedOut": "Sessão do Uika encerrada",
+      "orcaAccount": "Conta do Uika",
       "folder": "Pasta",
       "copyPath": "Copiar caminho",
       "pathCopied": "Caminho copiado",
@@ -6438,7 +6438,7 @@
       "model": "Modelo",
       "effort": "Esforço",
       "modelDefault": "Padrão",
-      "signInChanged": "O login do Orca mudou",
+      "signInChanged": "O login do Uika mudou",
       "whoCanAskName": "Quem pode pedir para {{name}}",
       "you": "Você",
       "owner": "Proprietário",
@@ -6511,10 +6511,10 @@
     },
     "connectorOffer": {
       "connected": "Conectado",
-      "paused": "Pausado até {{host}} fazer login no Orca.",
-      "onComputer": "Conecte-o no Orca do seu computador, pelo cartão neste chat.",
-      "addGitHubAccess": "Adicione repositórios ou organizações no Orca do seu computador, pelo cartão neste chat.",
-      "addWorkspace": "Adicione outro workspace no Orca do seu computador, pelo cartão neste chat.",
+      "paused": "Pausado até {{host}} fazer login no Uika.",
+      "onComputer": "Conecte-o no Uika do seu computador, pelo cartão neste chat.",
+      "addGitHubAccess": "Adicione repositórios ou organizações no Uika do seu computador, pelo cartão neste chat.",
+      "addWorkspace": "Adicione outro workspace no Uika do seu computador, pelo cartão neste chat.",
       "slack": "Converse com o bot em canais e mensagens diretas do Slack.",
       "google": "Deixe o bot trabalhar no seu Gmail, Agenda e Drive e inicie automações em novos e-mails.",
       "linear": "Passe issues ao bot mencionando-o com @ ou atribuindo a ele, e inicie automações em eventos do Linear.",
@@ -6575,7 +6575,7 @@
       "remoteMayAnswer": "Ainda pode responder em {{computer}}.",
       "remoteShortened": "Resposta abreviada. A resposta completa está em {{computer}}.",
       "needsLocalBot": "Este grupo precisa de pelo menos um bot neste computador.",
-      "remoteOnComputer": "Adicione ou remova bots de outros computadores no Orca em {{host}}.",
+      "remoteOnComputer": "Adicione ou remova bots de outros computadores no Uika em {{host}}.",
       "handoffsPaused": "Pausado após {{count}} repasses. Responda para continuar.",
       "deleteTitle": "Excluir {{name}}?",
       "deleteDescription": "Os bots dele não são excluídos.",
@@ -6619,7 +6619,7 @@
       "title": "Modelos de bots",
       "blank": "Bot em branco",
       "blankLine": "Diga no primeiro chat para que ele serve.",
-      "byOrca": "{{category}} · pelo Orca",
+      "byOrca": "{{category}} · pelo Uika",
       "useTemplate": "Usar modelo…",
       "firstChat": "O que ele faz primeiro",
       "needsSetup": "Precisa de configuração",
@@ -7041,8 +7041,8 @@
     },
     "accessDecide": {
       "expired": "Esta solicitação já foi respondida ou expirou.",
-      "grantedNotAdded": "O acesso foi concedido, mas {{person}} ainda não está na lista. O Orca vai adicionar essa pessoa.",
-      "signedOut": "Entre no Orca no seu computador para responder às solicitações.",
+      "grantedNotAdded": "O acesso foi concedido, mas {{person}} ainda não está na lista. O Uika vai adicionar essa pessoa.",
+      "signedOut": "Entre no Uika no seu computador para responder às solicitações.",
       "whatTheyCanDoMany": "O que eles podem fazer"
     },
     "waits": {
@@ -7057,7 +7057,7 @@
       "resume": "Retomar",
       "pause": "Pausar",
       "more": "Mais ações",
-      "orphanedNote": "O Orca de {{bot}} não lista mais esta automação, então as chamadas não são executadas.",
+      "orphanedNote": "O Uika de {{bot}} não lista mais esta automação, então as chamadas não são executadas.",
       "url": "URL",
       "copy": "Copiar",
       "copyUrl": "Copiar URL",
@@ -7095,9 +7095,9 @@
         "changeTitle": "Alterar segredo de assinatura",
         "addTitle": "Adicionar segredo de assinatura",
         "sender": "Remetente",
-        "modeGenerate": "O Orca cria um",
+        "modeGenerate": "O Uika cria um",
         "modePaste": "Colar o do remetente",
-        "generateNote": "O Orca cria este segredo. Depois você o copia no {{sender}}.",
+        "generateNote": "O Uika cria este segredo. Depois você o copia no {{sender}}.",
         "paste": "Segredo do {{sender}}",
         "save": "Salvar",
         "saved": "Segredo de assinatura salvo",
@@ -7219,9 +7219,9 @@
       "reading": "Conhecendo sua configuração…",
       "read": "Conhecendo sua configuração",
       "namesMore": "{{names}} e mais {{count}}",
-      "projectsReading": "Projetos: vendo o que você tem no Orca…",
+      "projectsReading": "Projetos: vendo o que você tem no Uika…",
       "projectsDone": "Analisei seus projetos",
-      "projectsNone": "Ainda não há projetos no Orca",
+      "projectsNone": "Ainda não há projetos no Uika",
       "projectsOne": "Encontrei 1 projeto: {{names}}",
       "projectsMany": "Encontrei {{count}} projetos: {{names}}",
       "githubReading": "GitHub: lendo seus PRs abertos…",
@@ -7250,7 +7250,7 @@
     "picture": {
       "invalid": "Não foi possível usar essa imagem. Escolha uma imagem PNG ou JPG.",
       "permissionDenied": "Permissão de acesso às fotos negada",
-      "unreadable": "O Orca não consegue ler essa imagem. Tente PNG ou JPEG.",
+      "unreadable": "O Uika não consegue ler essa imagem. Tente PNG ou JPEG.",
       "colorSky": "Céu",
       "colorWhite": "Branco",
       "colorPink": "Rosa",
@@ -7322,7 +7322,7 @@
         "needsSignIn": "Precisa entrar",
         "finishInBrowser": "Concluir no navegador",
         "finishing": "Concluindo login…",
-        "updateHost": "Atualizar o Orca em {{host}}",
+        "updateHost": "Atualizar o Uika em {{host}}",
         "cantReach": "Inacessível",
         "unsupported": "Este app ainda não tem suporte"
       },
@@ -7341,7 +7341,7 @@
         "step2": "Copie o endereço",
         "step2Detail": "A última página não vai carregar. Isso é esperado. Copie o endereço dela.",
         "step3": "Cole aqui",
-        "step3Detail": "O Orca conclui o login em {{host}}.",
+        "step3Detail": "O Uika conclui o login em {{host}}.",
         "title": "Entrar no {{app}}",
         "pastePlaceholder": "Cole o endereço",
         "open": "Abrir página de login",
@@ -7388,7 +7388,7 @@
         "unsupported": "Este app ainda não é compatível.",
         "unavailable": "Não foi possível alcançar este app. Verifique o endereço e tente novamente.",
         "noTool": "Este bot não tem mais essa ferramenta.",
-        "desktopOnly": "Faça login pelo Orca em {{host}}.",
+        "desktopOnly": "Faça login pelo Uika em {{host}}.",
         "denied": "O acesso não foi permitido.",
         "expired": "O login expirou. Tente novamente.",
         "couldNotSignIn": "Não foi possível fazer login. Tente novamente."
@@ -7573,7 +7573,7 @@
     "failures": {
       "lookUnfinished": "A última olhada não terminou.",
       "lookTimedOut": "A última olhada foi interrompida após {{minutes}} min.",
-      "lookInterrupted": "O Orca parou durante a última olhada.",
+      "lookInterrupted": "O Uika parou durante a última olhada.",
       "lookCouldNotStart": "A última olhada não pôde começar.",
       "lookAsleep": "A última olhada foi perdida porque este computador estava em repouso.",
       "tidyUpUnfinished": "A última arrumação não terminou.",
@@ -7582,11 +7582,11 @@
       "tidyUpAsleep": "A última arrumação foi perdida porque este computador estava em repouso.",
       "tidyUpUnreadChats": "A última arrumação não conseguiu ler os chats, então não foi executada.",
       "tidyUpNoDraft": "A última arrumação não respondeu com um novo MEMORY.md.",
-      "tidyUpNoOps": "A resposta da última arrumação não era uma lista de alterações que o Orca conseguisse ler.",
-      "tidyUpAllSkipped": "O Orca ignorou todas as alterações pedidas pela última arrumação, então nada mudou. ({{detail}})",
+      "tidyUpNoOps": "A resposta da última arrumação não era uma lista de alterações que o Uika conseguisse ler.",
+      "tidyUpAllSkipped": "O Uika ignorou todas as alterações pedidas pela última arrumação, então nada mudou. ({{detail}})",
       "tidyUpNotListLines": "A última arrumação não foi executada: o MEMORY.md tem mais do que algumas linhas que não são de lista, e a arrumação só lê linhas de lista.",
-      "tidyUpMovedOnly": "A última arrumação moveu linhas de status para memory/journal/, mas o Orca não conseguiu usar o resto da resposta. ({{detail}})",
-      "tidyUpBadTopic": "A última arrumação indicou um arquivo de tópico que o Orca não pode gravar, então nada mudou.",
+      "tidyUpMovedOnly": "A última arrumação moveu linhas de status para memory/journal/, mas o Uika não conseguiu usar o resto da resposta. ({{detail}})",
+      "tidyUpBadTopic": "A última arrumação indicou um arquivo de tópico que o Uika não pode gravar, então nada mudou.",
       "tidyUpTooLong": "O MEMORY.md da última arrumação passava de {{max}} linhas e não ficou mais curto, então nada mudou.",
       "tidyUpTooManyRemoved": "A última arrumação removeu linhas demais de uma vez, então nada mudou.",
       "tidyUpTooManyAdded": "A última arrumação adicionou linhas novas demais de uma vez, então nada mudou.",
@@ -7600,9 +7600,9 @@
       "toolSavedValueGone": "Esse valor salvo não está mais disponível. Digite-o novamente ou remova a linha dele.",
       "toolValueMissing": "Digite um valor em cada linha ou remova a linha.",
       "toolCredentialsUnreadable": "As credenciais de ferramentas salvas do bot estão ilegíveis. Digite os valores da ferramenta novamente.",
-      "toolSignInManaged": "O Orca faz login nesta ferramenta. Em vez disso, entre ou saia dela.",
-      "toolCredentialsRaced": "As credenciais de ferramentas do bot mudaram em outro Orca. Tente novamente.",
-      "toolSourceManaged": "O Orca gerencia esta ferramenta. Altere-a onde você a configurou.",
+      "toolSignInManaged": "O Uika faz login nesta ferramenta. Em vez disso, entre ou saia dela.",
+      "toolCredentialsRaced": "As credenciais de ferramentas do bot mudaram em outro Uika. Tente novamente.",
+      "toolSourceManaged": "O Uika gerencia esta ferramenta. Altere-a onde você a configurou.",
       "toolValuesUnmoved": "Uma ferramenta ainda guarda seus valores salvos. Abra as ferramentas do bot novamente para movê-los.",
       "googleAccountsChanged": "As contas do Google dele mudaram desde que você as abriu. Verifique-as e salve novamente.",
       "toolCodexCheckFailed": "O Codex não conseguiu verificar nem conectar as ferramentas. Verifique a configuração e tente novamente.",
@@ -7618,7 +7618,7 @@
       "toolSignInEnded": "O login já tinha terminado ou expirado. Comece de novo com Conectar.",
       "toolNotFound": "Este bot não tem nenhuma ferramenta chamada {{name}}.",
       "toolNeedsNoSignIn": "{{name}} usa seus valores salvos e não precisa de login.",
-      "toolSignInAgentUnsupported": "O Orca faz login em {{name}} só para Claude Code e Codex. Em vez disso, adicione-a com os valores de login.",
+      "toolSignInAgentUnsupported": "O Uika faz login em {{name}} só para Claude Code e Codex. Em vez disso, adicione-a com os valores de login.",
       "toolCodexNoSignInPage": "O Codex não forneceu uma página de login para {{name}}.",
       "toolClaudeSignInFailed": "O Claude não conseguiu começar o login em {{name}}.",
       "toolClaudeNoSignInPage": "O Claude não abriu uma página de login para {{name}}.",
@@ -7637,7 +7637,7 @@
       "groupNeedsLocalBot": "Este grupo precisa de pelo menos um bot neste computador.",
       "groupNameTaken": "{{name}} já está neste grupo. Os membros precisam de nomes diferentes para que as menções não fiquem ambíguas.",
       "groupPostFromHost": "Para publicar em um grupo com bots em outros computadores, use {{host}}.",
-      "groupPeerTooOld": "Atualize o Orca em {{host}} para adicionar os bots dele a um grupo.",
+      "groupPeerTooOld": "Atualize o Uika em {{host}} para adicionar os bots dele a um grupo.",
       "attachmentUnreadable": "Não é possível ler {{name}}.",
       "attachmentTooLarge": "{{name}} passa de {{maxMb}} MB.",
       "attachmentUploading": "{{name}} ainda está sendo enviado.",
@@ -7663,7 +7663,7 @@
       "groupRemoteUnreachableRetry": "Não foi possível alcançar {{host}}. {{detail}} Publique de novo para tentar outra vez.",
       "composioKeyCantCreateSessions": "Esta chave do Composio não consegue criar sessões. Ela precisa de {{permission}}.",
       "composioKeyNeedsPermission": "Esta chave do Composio não tem uma permissão. Ela precisa de {{permission}}.",
-      "composioKeyMissingPermission": "Esta chave do Composio não tem uma permissão de que o Orca precisa."
+      "composioKeyMissingPermission": "Esta chave do Composio não tem uma permissão de que o Uika precisa."
     },
     "pairedServers": {
       "heading": "Servidores pareados",
@@ -7840,9 +7840,9 @@
       "safetyCheck": "Verificação de segurança",
       "done": "Concluído",
       "waitingSignIn": "Aguardando login no seu navegador",
-      "signInFor": "Conecta {{host}} ao Orca.",
+      "signInFor": "Conecta {{host}} ao Uika.",
       "cancelSignIn": "Cancelar login",
-      "signIn": "Entre no Orca para compartilhar.",
+      "signIn": "Entre no Uika para compartilhar.",
       "signInToPublish": "Entrar para publicar",
       "reload": "Recarregar",
       "updateLink": "Atualizar link",
@@ -7897,11 +7897,11 @@
         "prepareAgain": "Este bot foi compartilhado de outra janela enquanto isso. Abra Compartilhar bot de novo.",
         "stopped": "Este link foi desativado. Publique para criar um novo link.",
         "moved": "Este link foi atualizado em outro lugar. Abra Compartilhar bot de novo para vê-lo.",
-        "unavailable": "O Orca Cloud ainda não aceita compartilhamentos de bots.",
-        "avatarRefused": "O Orca Cloud recusou a imagem do bot. Escolha outra imagem e tente novamente.",
+        "unavailable": "O Uika Cloud ainda não aceita compartilhamentos de bots.",
+        "avatarRefused": "O Uika Cloud recusou a imagem do bot. Escolha outra imagem e tente novamente.",
         "tooLarge": "Este bot é grande demais para compartilhar. Deixe de fora parte da memória ou das skills e tente novamente."
       },
-      "reconnect": "Entre no Orca de novo para compartilhar.",
+      "reconnect": "Entre no Uika de novo para compartilhar.",
       "flag": {
         "secret": "Segredo",
         "pipeToShell": "Executa um script baixado",
@@ -7977,7 +7977,7 @@
       "takesOverList": "Assume {{names}}. Os agentes deles continuam em execução.",
       "runsOn": "Executado em",
       "cantReach": "Não foi possível acessar {{host}}. Escolha outro computador.",
-      "otherAccount": "{{host}} usa a própria conta do Orca ({{email}}). Os bots dele publicam e se conectam com essa conta.",
+      "otherAccount": "{{host}} usa a própria conta do Uika ({{email}}). Os bots dele publicam e se conectam com essa conta.",
       "agent": "Agente",
       "computer": "Computador",
       "computerMessage": "Onde o bot é executado.",
@@ -7985,7 +7985,7 @@
       "noAgent": "Nenhum",
       "noChatAgents": "Nenhum agente de chat disponível em {{host}}.",
       "botsOffOn": "Os bots estão desativados em {{host}}",
-      "updateDesktopFirst": "Primeiro, atualize o Orca em {{host}}",
+      "updateDesktopFirst": "Primeiro, atualize o Uika em {{host}}",
       "checking": "Verificando…",
       "longerPurposeNeedsNewerOrca": "Para que serve passa de 200 caracteres. Encurte ou atualize para textos mais longos."
     },
@@ -8006,9 +8006,9 @@
     },
     "host": {
       "errors": {
-        "signedOut": "Faça login no Orca Cloud em {{host}} para conectar {{service}}.",
-        "accountChanged": "O login do Orca de {{host}} mudou. Comece de novo.",
-        "notRouted": "A página do {{service}} precisa abrir no navegador do Orca para {{host}}. Reconecte {{host}} e comece de novo."
+        "signedOut": "Faça login no Uika Cloud em {{host}} para conectar {{service}}.",
+        "accountChanged": "O login do Uika de {{host}} mudou. Comece de novo.",
+        "notRouted": "A página do {{service}} precisa abrir no navegador do Uika para {{host}}. Reconecte {{host}} e comece de novo."
       }
     },
     "slack": {
@@ -8019,10 +8019,10 @@
         "slackUnavailable": "O Slack não respondeu. Tente novamente.",
         "slackRefused": "O Slack se recusou a configurar o app.",
         "slackRefusedReason": "O Slack se recusou a configurar o app: {{reason}}",
-        "unknownBot": "O Orca Cloud ainda não viu este bot. Tente novamente em um minuto.",
+        "unknownBot": "O Uika Cloud ainda não viu este bot. Tente novamente em um minuto.",
         "wrongWorkspace": "O app deste bot no Slack está em outro workspace. Remova-o do Slack primeiro.",
         "notInstalled": "Adicione este bot ao Slack primeiro.",
-        "unreachable": "Não é possível acessar o Orca Cloud. Verifique sua conexão e tente novamente."
+        "unreachable": "Não é possível acessar o Uika Cloud. Verifique sua conexão e tente novamente."
       },
       "setup": {
         "checking": "Verificando o Slack…",
@@ -8039,7 +8039,7 @@
         "approve": "Aprovar no Slack",
         "waiting": "Aguardando o Slack…",
         "newLink": "Gerar link novo",
-        "uncertain": "O Slack pode ter criado um app chamado {{name}} que o Orca não consegue usar. Exclua-o nas configurações de apps do Slack se ele estiver lá e configure de novo.",
+        "uncertain": "O Slack pode ter criado um app chamado {{name}} que o Uika não consegue usar. Exclua-o nas configurações de apps do Slack se ele estiver lá e configure de novo.",
         "uncertainChecked": "Verifiquei o Slack: não existe esse app, ou eu o excluí",
         "again": "Configurar de novo",
         "tryIt": "Experimente em qualquer canal ou DM",
@@ -8069,10 +8069,10 @@
       "postAs": {
         "title": "Publicar como",
         "changeOn": "Altere em {{host}}",
-        "orcaUser": "Usuário do Orca",
-        "viaOrca": "{{name}} (via Orca)",
+        "orcaUser": "Usuário do Uika",
+        "viaOrca": "{{name}} (via Uika)",
         "sample": "Pode publicar depois disso",
-        "linePlain": "Quando você responde a uma thread do Slack pelo Orca, a resposta é publicada como {{name}}.",
+        "linePlain": "Quando você responde a uma thread do Slack pelo Uika, a resposta é publicada como {{name}}.",
         "approve": "Aprovar no Slack",
         "waitingOn": "Mudar para {{name}} exige que {{installer}} aprove no Slack.",
         "waiting": "Mudar para {{name}} exige aprovação no Slack."
@@ -8085,7 +8085,7 @@
         "label": "Refresh token de configuração",
         "paste": "Colar",
         "accessPasted": "Esse é o Access Token. Copie o Refresh Token, o que fica ao lado.",
-        "kept": "O Orca Cloud mantém este token criptografado, então seus próximos bots neste workspace precisam de um só clique.",
+        "kept": "O Uika Cloud mantém este token criptografado, então seus próximos bots neste workspace precisam de um só clique.",
         "step2Title": "Escolher o workspace",
         "step3Title": "Colar o Refresh Token"
       },
@@ -8099,7 +8099,7 @@
         "workspace": "Workspace"
       },
       "reconnect": {
-        "whyNeeded": "O Orca não tem um token do Slack válido para este workspace.",
+        "whyNeeded": "O Uika não tem um token do Slack válido para este workspace.",
         "continue": "Continuar",
         "stopped": "O Slack deixou de aceitar o token que {{host}} usa."
       }
@@ -8219,7 +8219,7 @@
       "search": "Buscar projetos",
       "noMatch": "Nenhum projeto corresponde à sua busca.",
       "remoteShort": "Em outro host",
-      "missingShort": "Não está mais no Orca",
+      "missingShort": "Não está mais no Uika",
       "remove": "Remover",
       "removeProject": "Remover {{project}}"
     },
@@ -8231,23 +8231,23 @@
       "errors": {
         "off": "O Linear chega em breve.",
         "replaced": "O Linear não concluiu. Uma conexão mais recente com o Linear ou o GitHub pode ter substituído esta. Comece de novo.",
-        "wrongAccount": "Este login foi iniciado em outra conta do Orca. Conecte o Linear novamente a partir desta.",
-        "alreadyLinked": "Esta conta do Orca está vinculada a outro usuário do Linear nesse workspace. Desvincule-a pelo ⋯ na página do Linear primeiro.",
+        "wrongAccount": "Este login foi iniciado em outra conta do Uika. Conecte o Linear novamente a partir desta.",
+        "alreadyLinked": "Esta conta do Uika está vinculada a outro usuário do Linear nesse workspace. Desvincule-a pelo ⋯ na página do Linear primeiro.",
         "notAMember": "Apenas membros plenos do workspace do Linear podem escolher pessoas dele.",
         "rateLimited": "Muitas tentativas. Aguarde um minuto e tente novamente.",
         "unavailable": "O Linear não respondeu. Tente novamente."
       },
       "connection": {
-        "removeNote": "As pessoas em {{workspace}} não podem mais passar issues para ele, e a lista de pessoas do Linear dele é limpa. O Orca continua instalado lá.",
+        "removeNote": "As pessoas em {{workspace}} não podem mais passar issues para ele, e a lista de pessoas do Linear dele é limpa. O Uika continua instalado lá.",
         "removeConfirm": "Remover",
         "finishSetup": "Concluir configuração"
       },
-      "howToAskPlain": "Mencione @Orca {{handle}} em uma issue ou adicione o rótulo bot:{{handle}}.",
+      "howToAskPlain": "Mencione @Uika {{handle}} em uma issue ou adicione o rótulo bot:{{handle}}.",
       "setup": {
         "isOn": "{{name}} está no Linear",
         "checking": "Verificando o Linear…",
         "retry": "Tentar novamente",
-        "install": "O Orca ainda não está instalado em {{workspace}}. Um administrador do Linear o instala uma vez para todos.",
+        "install": "O Uika ainda não está instalado em {{workspace}}. Um administrador do Linear o instala uma vez para todos.",
         "copyForAdmin": "Copiar link para o administrador",
         "installing": "Aguardando a instalação…",
         "copied": "Link copiado.",
@@ -8258,7 +8258,7 @@
       },
       "connect": {
         "another": "Usar outro workspace",
-        "stuck": "Travou em uma página do Linear que diz “Could not find OAuth client”? O app do Orca no Linear ainda não está liberado para este workspace. Um administrador do workspace dono do app precisa torná-lo público.",
+        "stuck": "Travou em uma página do Linear que diz “Could not find OAuth client”? O app do Uika no Linear ainda não está liberado para este workspace. Um administrador do workspace dono do app precisa torná-lo público.",
         "pick": "Escolha um workspace do Linear.",
         "handoffPick": "Escolha o workspace e depois Authorize.",
         "signIn": "Entrar no Linear",
@@ -8282,8 +8282,8 @@
       "errors": {
         "off": "O GitHub chega em breve.",
         "replaced": "O GitHub não concluiu. Uma conexão mais recente com o Linear ou o GitHub pode ter substituído esta. Comece de novo.",
-        "wrongAccount": "Este login foi iniciado em outra conta do Orca. Entre com o GitHub novamente nesta conta.",
-        "alreadyLinked": "Esta conta do Orca está vinculada a outro usuário do GitHub. Desvincule-a pelo ⋯ na página do GitHub primeiro.",
+        "wrongAccount": "Este login foi iniciado em outra conta do Uika. Entre com o GitHub novamente nesta conta.",
+        "alreadyLinked": "Esta conta do Uika está vinculada a outro usuário do GitHub. Desvincule-a pelo ⋯ na página do GitHub primeiro.",
         "unavailable": "O GitHub não respondeu. Tente novamente."
       },
       "setup": {
@@ -8292,7 +8292,7 @@
         "checking": "Verificando o GitHub…",
         "retry": "Tentar novamente",
         "installing": "Aguardando a instalação ou a aprovação de um proprietário da organização…",
-        "install": "Instalar o app Orca",
+        "install": "Instalar o app Uika",
         "finish": "Concluído",
         "connectTitle": "Conectar GitHub",
         "close": "Fechar",
@@ -8303,7 +8303,7 @@
         "pushesOnHost": "{{name}} faz push de código a partir de {{host}} com o login git de lá."
       },
       "connection": {
-        "removeNote": "As pessoas não podem mais pedir nada a ele no GitHub, e a lista de pessoas do GitHub dele é limpa. O app Orca continua instalado.",
+        "removeNote": "As pessoas não podem mais pedir nada a ele no GitHub, e a lista de pessoas do GitHub dele é limpa. O app Uika continua instalado.",
         "removeConfirm": "Remover",
         "finishSetup": "Concluir configuração",
         "refresh": "Atualizar",
@@ -8318,9 +8318,9 @@
       "addMore": "Adicionar repositórios ou uma organização",
       "checkingInstalls": "Verificando alterações no GitHub…",
       "connect": {
-        "readsOnly": "O Orca lê apenas seu nome de usuário e ID do GitHub.",
-        "requested": "Foi solicitado a um proprietário da organização que aprove o app Orca.",
-        "notInstalled": "O app Orca ainda não está em nenhum dos seus repositórios.",
+        "readsOnly": "O Uika lê apenas seu nome de usuário e ID do GitHub.",
+        "requested": "Foi solicitado a um proprietário da organização que aprove o app Uika.",
+        "notInstalled": "O app Uika ainda não está em nenhum dos seus repositórios.",
         "handoffPick": "Entre e escolha os repositórios.",
         "signIn": "Entrar no GitHub",
         "pickSubtitle": "Escolha os repositórios em que ele pode trabalhar"
@@ -8332,13 +8332,13 @@
       }
     },
     "connect": {
-      "finishOnHost": "Termine de conectar o {{service}} no Orca em {{host}}.",
+      "finishOnHost": "Termine de conectar o {{service}} no Uika em {{host}}.",
       "otherComputer": "Um bot em outro computador",
       "askEachTime": "Perguntar qual bot",
       "account": "Conta",
       "linkedAs": "Vinculada como",
       "defaultBot": "Bot padrão para meus pedidos",
-      "opensOnHost": "Abre no navegador do Orca em {{host}}.",
+      "opensOnHost": "Abre no navegador do Uika em {{host}}.",
       "signedInAs": "Conectado como {{who}}",
       "continueOn": "Continuar em {{host}}",
       "openSignInPage": "Abrir página de login",
@@ -8366,7 +8366,7 @@
         "description": "Escolha como {{bot}} entra no seu Gmail, Agenda e Drive.",
         "self": "Auto-hospedado",
         "selfNote": "Seu próprio app do Google.",
-        "orca": "Hospedado pelo Orca",
+        "orca": "Hospedado pelo Uika",
         "orcaNote": "Entre com o Google.",
         "soon": "Em breve"
       },
@@ -8415,7 +8415,7 @@
       },
       "disconnect": {
         "title": "Desconectar {{email}}?",
-        "revokeNote": "Os bots param de usar esta conta aqui, e o Google cancela o acesso do Orca em todo lugar onde foi permitido.",
+        "revokeNote": "Os bots param de usar esta conta aqui, e o Google cancela o acesso do Uika em todo lugar onde foi permitido.",
         "removeOneNote": "Os bots param de usar esta conta aqui.",
         "removeNote": "Os bots param de usar esta conta aqui. As configurações do bot permanecem, então é só usar Conectar Google para reativar.",
         "promotes": "{{email}} passa a ser a padrão.",
@@ -8431,7 +8431,7 @@
       "addAccount": "Adicionar outra conta",
       "signIn": "Entrar no Google",
       "handoff": "Escolha sua conta e depois Permitir.",
-      "signInWarning": "O Google vai mostrar um aviso porque este app é seu e acabou de ser criado. Escolha Avançado, depois Acessar Orca, e marque todas as caixas na próxima tela.",
+      "signInWarning": "O Google vai mostrar um aviso porque este app é seu e acabou de ser criado. Escolha Avançado, depois Acessar Uika, e marque todas as caixas na próxima tela.",
       "signInRun": {
         "failed": "O login do Google falhou. Tente novamente."
       }
@@ -8443,13 +8443,13 @@
       "tidyUp": "Arrumação"
     },
     "list": {
-      "updateOrcaOn": "Atualize o Orca em {{host}}",
+      "updateOrcaOn": "Atualize o Uika em {{host}}",
       "cantReach": "Não foi possível acessar {{host}}. Os bots dele aparecem quando ele voltar.",
       "noBotsYet": "Nenhum bot ainda.",
       "offline": "Offline",
       "offEnd": "Os bots estão desativados em {{host}}.",
       "readFailed": "Não foi possível carregar os bots em {{host}}.",
-      "updateToSee": "Atualize o Orca em {{host}} para ver os bots dele.",
+      "updateToSee": "Atualize o Uika em {{host}} para ver os bots dele.",
       "showMore": "Mostrar mais {{count}}",
       "showMoreBots_one": "Mostrar mais {{count}} bot",
       "showMoreBots_many": "Mostrar mais {{count}} bots",
@@ -8471,7 +8471,7 @@
   },
   "hostMutation": {
     "renameOffline": "{{host}} está offline. Seu texto fica aqui até que você possa salvar.",
-    "renameUnconfirmed": "Ainda não confirmado. O Orca verifica o nome quando {{host}} voltar.",
+    "renameUnconfirmed": "Ainda não confirmado. O Uika verifica o nome quando {{host}} voltar.",
     "saving": "Salvando",
     "serverUnreachable": "Não foi possível acessar o servidor."
   },
@@ -8537,8 +8537,8 @@
     "signIn": "Entrar",
     "projectsOnly": "Somente {{projects}}",
     "moreFor": "Mais para {{name}}",
-    "moveToOrca": "Mover para o Orca",
-    "copyToOrca": "Copiar para o Orca",
+    "moveToOrca": "Mover para o Uika",
+    "copyToOrca": "Copiar para o Uika",
     "signInAgain": "Entrar novamente",
     "signOut": "Sair",
     "workspaces": "Espaços de trabalho",
@@ -8571,14 +8571,14 @@
     "restartSessions": "Reiniciar sessões ({{count}})",
     "restarted": "Sessões reiniciadas: {{count}}",
     "agentFileTitle": "Ativar {{server}} para {{agent}}?",
-    "agentFileMessage": "O Orca vai manter seus servidores MCP no arquivo de configurações do {{agent}} ({{file}}). Suas próprias entradas continuam como estão.",
-    "agentFilesMessage": "O Orca vai manter seus servidores MCP nos arquivos de configurações deles. Suas próprias entradas continuam como estão.",
+    "agentFileMessage": "O Uika vai manter seus servidores MCP no arquivo de configurações do {{agent}} ({{file}}). Suas próprias entradas continuam como estão.",
+    "agentFilesMessage": "O Uika vai manter seus servidores MCP nos arquivos de configurações deles. Suas próprias entradas continuam como estão.",
     "allow": "Permitir",
     "removeTitle": "Remover {{name}}?",
     "removeMessageSavedData": "As sessões que o usam podem perder o acesso agora. Isso pode excluir cabeçalhos, variáveis de ambiente ou login salvos dele. Nesse caso, talvez seja preciso inseri-los novamente ou entrar de novo para recuperar esse acesso.",
     "remove": "Remover",
-    "moveTitle": "Mover {{name}} para o Orca?",
-    "moveMessage": "O Orca o remove das configurações de {{agents}} e mantém um backup.",
+    "moveTitle": "Mover {{name}} para o Uika?",
+    "moveMessage": "O Uika o remove das configurações de {{agents}} e mantém um backup.",
     "move": "Mover",
     "workspacesCount": "{{count}} espaços de trabalho",
     "workspacesAllButCount": "Todos, exceto {{count}}",

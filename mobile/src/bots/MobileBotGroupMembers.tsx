@@ -229,7 +229,7 @@ export function MobileBotGroupMembers({
           <SettingsNote>
             {t(
               'bots.groups.remoteOnComputer',
-              'Add or remove bots from other computers in Orca on {{host}}.',
+              'Add or remove bots from other computers in Uika on {{host}}.',
               { host: hostName }
             )}
           </SettingsNote>

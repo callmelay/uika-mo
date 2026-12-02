@@ -238,7 +238,7 @@ export function HostUpdatesSection(props: {
     // phone, or one whose updater hasn't found the version yet, updates from its own window.
     (props.openUpdate &&
     (!automatic || (!orcaDue && orca.snapshot?.status.state !== 'not-available'))
-      ? t('host.edit.updateStepsDesktop', 'On the computer, open Orca and check for updates.')
+      ? t('host.edit.updateStepsDesktop', 'On the computer, open Uika and check for updates.')
       : null)
   if (listed.length === 0 && !orcaDue && !servers.anyDue) {
     const upToDate = orca.snapshot?.status.state === 'not-available'
@@ -249,7 +249,7 @@ export function HostUpdatesSection(props: {
         >
           <ListRow
             key="version"
-            title={t('host.edit.orcaVersion', 'Orca version')}
+            title={t('host.edit.orcaVersion', 'Uika version')}
             value={installed ?? undefined}
           />
         </SettingsSection>

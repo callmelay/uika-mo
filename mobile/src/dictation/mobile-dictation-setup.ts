@@ -40,7 +40,7 @@ function isLegacyDesktopSpeechSetupReply(reply: RpcResponse): boolean {
 function speechlessServerMessage(t: Translate): string {
   return t(
     'dictation.setup.serverUpdateRequired',
-    'Update Orca on this server to use voice dictation.'
+    'Update Uika on this server to use voice dictation.'
   )
 }
 
@@ -165,7 +165,7 @@ export async function fetchDictationSetup(
     throw new DictationHostUpdateError(
       translate(
         'dictation.setup.desktopUpdateRequired',
-        'Update the paired desktop Orca app to use mobile voice settings.'
+        'Update the paired desktop Uika app to use mobile voice settings.'
       )
     )
   }

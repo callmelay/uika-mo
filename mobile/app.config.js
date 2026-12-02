@@ -22,9 +22,39 @@ function uikaSplashPlugin(plugin) {
   return ['expo-splash-screen', { ...plugin[1], image: './assets/uika/splash-icon.png' }]
 }
 
+// Permission prompts and their translations name the product; Uika builds say Uika without editing upstream files.
+function uikaCopy(value) {
+  if (!UIKA_BUILD) {
+    return value
+  }
+  if (typeof value === 'string') {
+    return value.replace(/\bOrca\b/g, 'Uika')
+  }
+  if (Array.isArray(value)) {
+    return value.map(uikaCopy)
+  }
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, uikaCopy(item)]))
+  }
+  return value
+}
+
+function uikaLocales(locales) {
+  if (!UIKA_BUILD || !locales) {
+    return locales
+  }
+  return Object.fromEntries(
+    Object.entries(locales).map(([language, file]) => [
+      language,
+      uikaCopy(typeof file === 'string' ? require(file) : file)
+    ])
+  )
+}
+
 module.exports = ({ config }) => ({
   ...config,
   name: UIKA_APP_NAME || config.name,
+  locales: uikaLocales(config.locales),
   ...(UIKA_BUILD
     ? {
         version: UIKA_VERSION.version,
@@ -58,7 +88,11 @@ module.exports = ({ config }) => ({
       ? { bundleIdentifier: UIKA_IOS_BUNDLE_ID, googleServicesFile: undefined }
       : {}),
     ...(UIKA_BUILD
-      ? { buildNumber: String(UIKA_VERSION.android.versionCode), icon: './assets/uika/icon.png' }
+      ? {
+          buildNumber: String(UIKA_VERSION.android.versionCode),
+          icon: './assets/uika/icon.png',
+          infoPlist: uikaCopy(config.ios?.infoPlist)
+        }
       : {}),
     entitlements: { ...config.ios?.entitlements, 'aps-environment': APS_ENVIRONMENT }
   },
@@ -72,6 +106,6 @@ module.exports = ({ config }) => ({
             icon: NOTIFICATION_ICON
           }
         ]
-      : uikaSplashPlugin(plugin)
+      : uikaCopy(uikaSplashPlugin(plugin))
   )
 })
