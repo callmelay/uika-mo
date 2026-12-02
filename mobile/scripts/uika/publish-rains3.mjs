@@ -2,6 +2,7 @@
 // Uika fork: publish a signed Uika Mobile APK to RainS3 (uika-mobile/). The desktop's download QR and the phone's
 // updater read index.html / latest.json there. latest.json goes up last, so readers never see a half release.
 //   node scripts/uika/publish-rains3.mjs <apk>          upload APK, page, icon, then latest.json
+//   node scripts/uika/publish-rains3.mjs --page            re-upload only the download page and icon
 //   node scripts/uika/publish-rains3.mjs --is-unpublished  print "true" when uika-app-version.json is newer than the live manifest
 // Keys: UIKA_S3_ACCESS_KEY + UIKA_S3_SECRET_KEY, or UIKA_S3_CREDENTIALS = path to {"accessKeyId","secretAccessKey"}.
 import crypto from 'node:crypto'
@@ -142,13 +143,7 @@ async function liveVersion() {
   return (await reply.json()).version
 }
 
-async function publish(apk) {
-  const keys = loadKeys()
-  const apkKey = `${PREFIX}uika-mobile-${version}.apk`
-  await putFile(keys, apk, apkKey, {
-    contentType: 'application/vnd.android.package-archive',
-    cacheControl: 'public, max-age=31536000, immutable'
-  })
+async function publishPage(keys) {
   await putFile(keys, path.join(scriptDir, 'download-page.html'), `${PREFIX}index.html`, {
     contentType: 'text/html; charset=utf-8',
     cacheControl: 'public, max-age=300'
@@ -157,6 +152,16 @@ async function publish(apk) {
     contentType: 'image/png',
     cacheControl: 'public, max-age=86400'
   })
+}
+
+async function publish(apk) {
+  const keys = loadKeys()
+  const apkKey = `${PREFIX}uika-mobile-${version}.apk`
+  await putFile(keys, apk, apkKey, {
+    contentType: 'application/vnd.android.package-archive',
+    cacheControl: 'public, max-age=31536000, immutable'
+  })
+  await publishPage(keys)
   const manifest = {
     version,
     versionCode,
@@ -182,9 +187,11 @@ const arg = process.argv[2]
 if (arg === '--is-unpublished') {
   const live = await liveVersion()
   console.log(live === null || compareVersions(version, live) > 0 ? 'true' : 'false')
+} else if (arg === '--page') {
+  await publishPage(loadKeys())
 } else if (arg && fs.existsSync(arg)) {
   await publish(arg)
 } else {
-  console.error('usage: publish-rains3.mjs <apk> | --is-unpublished')
+  console.error('usage: publish-rains3.mjs <apk> | --page | --is-unpublished')
   process.exitCode = 2
 }

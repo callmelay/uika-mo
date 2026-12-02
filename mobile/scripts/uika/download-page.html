@@ -23,9 +23,23 @@
   .card b { color: var(--fg); }
   .meta { font-size: 13px; color: var(--muted); }
   .hidden { display: none; }
+  /* In-app browsers (WeChat, QQ, ...) block APK downloads: point at their "open in browser" menu. */
+  .inapp { position: fixed; inset: 0; z-index: 10; background: rgba(0, 0, 0, .93); color: #fff; text-align: right; }
+  .inapp svg { width: 120px; height: 120px; margin: 8px 18px 0 0; }
+  .inapp .tip { text-align: center; padding: 0 28px; font-size: 18px; line-height: 1.7; margin-top: 8px; }
+  .inapp .tip b { color: #ffd76a; }
+  .inapp .sub { text-align: center; font-size: 14px; color: rgba(255, 255, 255, .7); margin-top: 18px; padding: 0 28px; }
 </style>
 </head>
 <body>
+<div id="inapp" class="inapp hidden" role="dialog" aria-label="请在浏览器中打开">
+  <svg viewBox="0 0 120 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M20 110 C 40 60, 70 40, 104 16" />
+    <path d="M78 14 L 106 14 L 102 42" />
+  </svg>
+  <div class="tip">点击右上角 <b>···</b><br>选择 <b id="inapp-action">「在浏览器打开」</b><br>即可下载安装 Uika</div>
+  <div class="sub">当前 App 内置浏览器不支持下载安装包</div>
+</div>
 <main>
   <img class="icon" src="uika-icon.png" alt="Uika">
   <h1>Uika 手机端</h1>
@@ -36,8 +50,7 @@
     <div id="meta" class="meta">正在获取最新版本…</div>
     <div class="card">
       <b>安装提示</b><br>
-      下载后打开 APK 安装；如提示「禁止安装未知来源应用」，请在系统设置里允许浏览器安装应用。<br>
-      在微信里打开本页时，请点右上角「…」选择「在浏览器打开」再下载。
+      下载后打开 APK 安装；如提示「禁止安装未知来源应用」，请在系统设置里允许浏览器安装应用。
     </div>
   </div>
 
@@ -52,21 +65,39 @@
   </div>
 </main>
 <script>
-  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+  const ua = navigator.userAgent;
+  const isIOS = /iPhone|iPad|iPod/i.test(ua) ||
     (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  // WeChat, QQ (not the QQ Browser app), DingTalk, Weibo, Alipay, Feishu/Lark, Douyin: none can download APKs.
+  const inApp = /MicroMessenger|\sQQ\/|DingTalk|Weibo|AlipayClient|Lark|Feishu|aweme|BytedanceWebview/i.test(ua);
+  const overlay = document.getElementById('inapp');
   if (isIOS) {
     document.getElementById('android').classList.add('hidden');
     document.getElementById('ios').classList.remove('hidden');
+    document.getElementById('inapp-action').textContent = '「在 Safari 中打开」';
+  }
+  if (inApp) {
+    overlay.classList.remove('hidden');
+    overlay.addEventListener('click', () => overlay.classList.add('hidden'));
   }
   fetch('latest.json?t=' + Date.now(), { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((m) => {
       const a = document.getElementById('apk');
-      a.href = m.apk;
       a.removeAttribute('aria-disabled');
-      a.textContent = '下载安卓版 ' + m.version;
+      if (inApp) {
+        a.href = '#';
+        a.textContent = '请在浏览器中打开后下载';
+        a.addEventListener('click', (event) => {
+          event.preventDefault();
+          overlay.classList.remove('hidden');
+        });
+      } else {
+        a.href = m.apk;
+        a.textContent = '下载安卓版 ' + m.version;
+      }
       const mb = m.size ? (m.size / 1048576).toFixed(1) + ' MB · ' : '';
-      document.getElementById('meta').textContent = mb + '更新于 ' + new Date(m.publishedAt).toLocaleDateString('zh-CN');
+      document.getElementById('meta').textContent = mb + '版本 ' + m.version + ' · 更新于 ' + new Date(m.publishedAt).toLocaleDateString('zh-CN');
     })
     .catch(() => { document.getElementById('meta').textContent = '暂时无法获取版本信息，请稍后刷新重试。'; });
 </script>
