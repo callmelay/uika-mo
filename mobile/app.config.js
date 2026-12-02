@@ -22,6 +22,25 @@ function uikaSplashPlugin(plugin) {
   return ['expo-splash-screen', { ...plugin[1], image: './assets/uika/splash-icon.png' }]
 }
 
+// Release builds minify; local Expo modules are kept by name like the upstream ones in app.json.
+function uikaBuildPropertiesPlugin(plugin) {
+  if (!UIKA_BUILD || !Array.isArray(plugin) || plugin[0] !== 'expo-build-properties') {
+    return plugin
+  }
+  const android = plugin[1]?.android ?? {}
+  const keep = '-keep class expo.modules.uikaapkinstaller.** { *; }'
+  return [
+    'expo-build-properties',
+    {
+      ...plugin[1],
+      android: {
+        ...android,
+        extraProguardRules: [android.extraProguardRules, keep].filter(Boolean).join('\n')
+      }
+    }
+  ]
+}
+
 // Permission prompts and their translations name the product; Uika builds say Uika without editing upstream files.
 function uikaCopy(value) {
   if (!UIKA_BUILD) {
@@ -75,7 +94,12 @@ module.exports = ({ config }) => ({
             ...config.android?.adaptiveIcon,
             foregroundImage: './assets/uika/adaptive-icon.png',
             backgroundColor: UIKA_ICON_BACKGROUND
-          }
+          },
+          // In-app updates hand the downloaded APK to the system installer (modules/uika-apk-installer).
+          permissions: [
+            ...(config.android?.permissions ?? []),
+            'android.permission.REQUEST_INSTALL_PACKAGES'
+          ]
         }
       : {})
   },
@@ -106,6 +130,6 @@ module.exports = ({ config }) => ({
             icon: NOTIFICATION_ICON
           }
         ]
-      : uikaCopy(uikaSplashPlugin(plugin))
+      : uikaCopy(uikaBuildPropertiesPlugin(uikaSplashPlugin(plugin)))
   )
 })

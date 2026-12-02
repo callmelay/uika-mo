@@ -8429,6 +8429,18 @@
     },
     "download": {
       "openPage": "打開下載頁"
+    },
+    "inAppUpdate": {
+      "downloading": "正在下載 Uika {{version}}",
+      "downloadingHint": "請保持 Uika 開啟，下載完成後會自動開啟安裝畫面。",
+      "readyTitle": "Uika {{version}} 已下載完成",
+      "readyBody": "請在系統安裝畫面中確認安裝。首次安裝時 Android 會要求允許 Uika 安裝應用程式，允許後再點一次「安裝」。",
+      "install": "安裝",
+      "later": "稍後",
+      "failedTitle": "更新下載失敗",
+      "retry": "重試",
+      "openPage": "在瀏覽器中下載",
+      "close": "關閉"
     }
   }
 }

@@ -8970,6 +8970,18 @@
     },
     "download": {
       "openPage": "Open download page"
+    },
+    "inAppUpdate": {
+      "downloading": "Downloading Uika {{version}}",
+      "downloadingHint": "Keep Uika open. The installer opens when the download finishes.",
+      "readyTitle": "Uika {{version}} is ready to install",
+      "readyBody": "Confirm in the system installer. The first time, Android asks you to allow Uika to install apps; allow it, then tap Install again.",
+      "install": "Install",
+      "later": "Later",
+      "failedTitle": "Update download failed",
+      "retry": "Try again",
+      "openPage": "Download in browser",
+      "close": "Close"
     }
   }
 }

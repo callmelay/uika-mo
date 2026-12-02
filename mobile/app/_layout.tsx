@@ -33,6 +33,7 @@ import { consumeInitialLaunchIntent } from '../src/navigation/initial-launch-int
 import { recoverMobileRelayPairing } from '../src/pairing/mobile-relay-pairing-recovery'
 import { appUpdateChecker, isRetiredGithubAndroidApp } from '../src/app-update/app-update-runtime'
 import { AppMoveScreen } from '../src/app-move/AppMoveScreen'
+import { UikaInAppUpdateSheet } from '../src/uika/app-update/UikaInAppUpdateSheet'
 import { SideSafeArea } from '../src/layout/side-safe-area'
 import { BotLinkRouter } from '../src/bots/BotLinkRouter'
 import { SideRailProvider } from '../src/layout/side-rail'
@@ -265,6 +266,8 @@ export default function RootLayout() {
             <BotLinkRouter />
           </SideRailProvider>
           {isRetiredGithubAndroidApp ? <AppMoveScreen /> : null}
+          {/* Uika fork: in-app APK update progress, above every screen. */}
+          <UikaInAppUpdateSheet />
         </View>
       </OrcaQueryProvider>
     </RpcClientProvider>

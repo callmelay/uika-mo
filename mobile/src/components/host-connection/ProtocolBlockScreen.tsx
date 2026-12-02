@@ -12,6 +12,7 @@ import type { MobileWebBundleCompatVerdict } from '../../transport/web-bundle/mo
 import type { PageRouteRefusalVerdict } from '../../mobile-web-shell/routing/page-route-policy'
 import { HostUpdateNotice } from '../../host-update-notice/HostUpdateNotice'
 import { isUikaMobileBuild } from '../../uika/app-update/uika-download-update-source'
+import { canUpdateUikaInApp, startUikaInAppUpdate } from '../../uika/app-update/uika-in-app-update'
 import { UIKA_MOBILE_DOWNLOAD_PAGE_URL } from '../../../../src/shared/uika/uika-mobile-download'
 
 const RELEASES_URL = 'https://github.com/stablyai/orca/releases'
@@ -227,6 +228,11 @@ function PhoneSideWall({
           <Pressable
             style={({ pressed }) => [styles.primaryButton, pressed && styles.pressed]}
             onPress={() => {
+              // Uika fork: Uika Android builds update in the app rather than on the download page.
+              if (primaryAction.url === UIKA_MOBILE_DOWNLOAD_PAGE_URL && canUpdateUikaInApp) {
+                void startUikaInAppUpdate()
+                return
+              }
               // Use external-link seam: page’s RN openURL calls window.open, which both shells refuse despite resolving.
               openExternalLink(primaryAction.url)
             }}

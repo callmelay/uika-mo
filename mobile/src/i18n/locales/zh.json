@@ -8878,6 +8878,18 @@
     },
     "download": {
       "openPage": "打开下载页"
+    },
+    "inAppUpdate": {
+      "downloading": "正在下载 Uika {{version}}",
+      "downloadingHint": "请保持 Uika 打开，下载完成后会自动打开安装界面。",
+      "readyTitle": "Uika {{version}} 已下载完成",
+      "readyBody": "请在系统安装界面中确认安装。首次安装时安卓会请求允许 Uika 安装应用，允许后再点一次「安装」。",
+      "install": "安装",
+      "later": "稍后",
+      "failedTitle": "更新下载失败",
+      "retry": "重试",
+      "openPage": "在浏览器中下载",
+      "close": "关闭"
     }
   }
 }

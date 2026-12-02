@@ -20,6 +20,7 @@ import {
   createUikaDownloadUpdateSource,
   isUikaMobileBuild
 } from '../uika/app-update/uika-download-update-source'
+import { canUpdateUikaInApp, startUikaInAppUpdate } from '../uika/app-update/uika-in-app-update'
 
 // expoConfig is embedded binary manifest because app does not use expo-updates; SDK 55 removed nativeAppVersion. Revisit version source if adopting OTA updates.
 export const installedAppVersion: string | null = Constants.expoConfig?.version ?? null
@@ -85,5 +86,10 @@ export function useAppUpdateState(): AppUpdateState {
 
 /** Opens the update the check found: the GitHub release (Android) or App Store (iOS). */
 export function openAppUpdate(url: string): void {
+  // Uika fork: Uika Android builds download and install the APK in the app instead of opening the page.
+  if (canUpdateUikaInApp && !isGooglePlayInstall) {
+    void startUikaInAppUpdate()
+    return
+  }
   void Linking.openURL(url).catch(() => {})
 }
