@@ -175,7 +175,7 @@ jobs:
         env:
           UIKA_S3_ACCESS_KEY: ${{ secrets.UIKA_S3_ACCESS_KEY }}
           UIKA_S3_SECRET_KEY: ${{ secrets.UIKA_S3_SECRET_KEY }}
-          APK: ${{ needs.build.outputs.apk }}
+          APK: uika-mobile-${{ needs.build.outputs.version }}.apk
         run: |
           set -euo pipefail
           if [ -z "$UIKA_S3_ACCESS_KEY" ] || [ -z "$UIKA_S3_SECRET_KEY" ]; then
@@ -188,7 +188,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.build.outputs.tag }}
-          APK: ${{ needs.build.outputs.apk }}
+          APK: uika-mobile-${{ needs.build.outputs.version }}.apk
           VERSION: ${{ needs.build.outputs.version }}
         run: |
           set -euo pipefail
