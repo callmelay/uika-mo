@@ -1,0 +1,27 @@
+{
+  "uika-cli": [
+    "orca-cli"
+  ],
+  "uika-computer-use": [
+    "orca-computer-use",
+    "computer-use"
+  ],
+  "uika-emulator": [
+    "orca-emulator"
+  ],
+  "uika-emulator-android": [
+    "orca-emulator-android"
+  ],
+  "uika-jira": [
+    "orca-jira"
+  ],
+  "uika-linear": [
+    "orca-linear"
+  ],
+  "uika-per-workspace-env": [
+    "orca-per-workspace-env"
+  ],
+  "uika-plugin-authoring": [
+    "orca-plugin-authoring"
+  ]
+}

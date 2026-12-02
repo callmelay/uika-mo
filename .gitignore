@@ -1,0 +1,5 @@
+node_modules/
+src/packages/process-host/dist/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,159 @@
+name: Android Release
+
+# Tag android-v<version> (matching mobile/app.json) builds a release-signed APK and publishes it to GitHub Releases.
+# Pushes to main and manual runs without "publish" only build, so a broken build shows up before a release.
+on:
+  push:
+    branches: [main]
+    tags: ['android-v*']
+    paths:
+      - 'mobile/**'
+      - 'src/shared/**'
+      - 'src/packages/process-host/**'
+      - '.github/workflows/android-release.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish android-v<version> to GitHub Releases (needs the signing secrets)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  UIKA_ANDROID_PACKAGE: ai.exgravity.uika
+  UIKA_IOS_BUNDLE_ID: ai.exgravity.uika
+  UIKA_APP_NAME: Uika
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    defaults:
+      run:
+        working-directory: mobile
+    outputs:
+      publish: ${{ steps.release.outputs.publish_release }}
+      version: ${{ steps.release.outputs.version }}
+      tag: ${{ steps.release.outputs.tag }}
+      apk: ${{ steps.apk.outputs.name }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Setup pnpm
+        run: npm install -g "$(node -p 'require("./package.json").packageManager.split("+")[0]')"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Resolve version
+        id: release
+        env:
+          MOBILE_ANDROID_PUBLISH_RELEASE: ${{ github.event.inputs.publish }}
+        run: node scripts/prepare-android-release.mjs
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Expo prebuild
+        run: npx expo prebuild --platform android --no-install
+
+      # Releases must use the Uika key so installed apps can update; plain builds fall back to debug signing.
+      - name: Prepare signing key
+        env:
+          PUBLISH: ${{ steps.release.outputs.publish_release }}
+          KEYSTORE_BASE64: ${{ secrets.UIKA_ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.UIKA_ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.UIKA_ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.UIKA_ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$KEYSTORE_PASSWORD" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASSWORD" ]; then
+            umask 077
+            printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/uika-release.keystore"
+            {
+              echo "ORCA_ANDROID_REQUIRE_RELEASE_SIGNING=true"
+              echo "ORCA_ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/uika-release.keystore"
+              echo "ORCA_ANDROID_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD"
+              echo "ORCA_ANDROID_KEY_ALIAS=$KEY_ALIAS"
+              echo "ORCA_ANDROID_KEY_PASSWORD=$KEY_PASSWORD"
+            } >> "$GITHUB_ENV"
+            echo "Signing with the Uika release key."
+          elif [ "$PUBLISH" = "true" ]; then
+            echo "::error::Release builds need the UIKA_ANDROID_* signing secrets (see README.md)."
+            exit 1
+          else
+            echo "::warning::UIKA_ANDROID_* secrets are not set; this test build is debug-signed and is not published."
+          fi
+
+      - name: Build APK
+        run: cd android && ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,armeabi-v7a --console=plain
+
+      - name: Remove signing key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/uika-release.keystore"
+
+      - name: Name APK
+        id: apk
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          set -euo pipefail
+          name="uika-mobile-${VERSION}.apk"
+          mv android/app/build/outputs/apk/release/app-release.apk "$name"
+          sha256sum "$name" > "$name.sha256"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          cat "$name.sha256"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: uika-mobile-apk
+          path: |
+            mobile/${{ steps.apk.outputs.name }}
+            mobile/${{ steps.apk.outputs.name }}.sha256
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    # gh release create needs write access; the build job above stays read-only.
+    permissions:
+      contents: write
+    steps:
+      - name: Download APK
+        uses: actions/download-artifact@v8
+        with:
+          name: uika-mobile-apk
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.build.outputs.tag }}
+          APK: ${{ needs.build.outputs.apk }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" "$APK.sha256" --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" "$APK" "$APK.sha256" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --title "Uika 手机端 $VERSION（Android）" \
+              --notes "下载 $APK 安装到安卓手机。需要电脑端 Uika 配合使用；外网连接需在电脑端登录 uika 账户并选择 Uika Relay。"
+          fi
