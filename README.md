@@ -46,10 +46,14 @@ cd android && ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
 
 - 推送到 `main`：自动构建一次 APK（作为 Actions 产物，不发布），用于检查能否构建。
 - 发布新版本：
-  1. 修改 `mobile/app.json` 里的 `expo.version`（如 `0.1.0`）和 `expo.android.versionCode`（必须比上次大），提交；
-  2. 打标签并推送：`git tag android-v0.1.0 && git push origin android-v0.1.0`；
+  1. 修改 `mobile/uika-app-version.json` 里的 `version`（如 `1.0.1`）和 `versionCode`（必须比上次大），提交；
+     （Uika 的版本号单独放在这个文件里，`app.json` 保持上游 Orca 的原样）
+  2. 打标签并推送：`git tag android-v1.0.1 && git push origin android-v1.0.1`；
   3. 流水线构建正式签名的 APK，发布到本仓库的 Releases。
 - 也可以在 Actions 页面手动运行 Android Release，勾选 publish 发布当前版本。
+
+国内用户的下载地址是雨云（RainS3）上的下载页：<https://uika-agent.cn-nb1.rains3.com/uika-mobile/index.html>，
+电脑端 Uika「手机」页的下载二维码和 App 内的「检查更新」都指向这里（读取同目录的 `latest.json`）。
 
 ### 签名密钥（发布必需）
 

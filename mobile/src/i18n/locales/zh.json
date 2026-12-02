@@ -8875,6 +8875,9 @@
       "callTokens": "输入 {{input}} · 输出 {{output}} · 命中 {{hit}}",
       "failed": "失败",
       "noCalls": "还没有调用记录"
+    },
+    "download": {
+      "openPage": "打开下载页"
     }
   }
 }

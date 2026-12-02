@@ -16,6 +16,10 @@ import {
   createGithubReleaseUpdateSource,
   RETIRED_ANDROID_RELEASE_TAG_PREFIX
 } from './github-release-update-source'
+import {
+  createUikaDownloadUpdateSource,
+  isUikaMobileBuild
+} from '../uika/app-update/uika-download-update-source'
 
 // expoConfig is embedded binary manifest because app does not use expo-updates; SDK 55 removed nativeAppVersion. Revisit version source if adopting OTA updates.
 export const installedAppVersion: string | null = Constants.expoConfig?.version ?? null
@@ -30,6 +34,12 @@ export const isGooglePlayInstall =
 
 /** The channel that installed this binary. */
 function resolveAppUpdateSource(): AppUpdateSource | null {
+  // Uika fork: Uika APKs come from the RainS3 download page; there is no Uika App Store listing yet.
+  if (isUikaMobileBuild) {
+    return Platform.OS === 'android' && !isGooglePlayInstall
+      ? createUikaDownloadUpdateSource((input, init) => fetch(input, init))
+      : null
+  }
   if (Platform.OS === 'android') {
     if (isGooglePlayInstall) {
       return null

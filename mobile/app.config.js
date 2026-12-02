@@ -7,13 +7,48 @@ const APS_ENVIRONMENT =
 const UIKA_ANDROID_PACKAGE = process.env.UIKA_ANDROID_PACKAGE?.trim()
 const UIKA_IOS_BUNDLE_ID = process.env.UIKA_IOS_BUNDLE_ID?.trim()
 const UIKA_APP_NAME = process.env.UIKA_APP_NAME?.trim()
+const UIKA_BUILD = Boolean(UIKA_ANDROID_PACKAGE || UIKA_IOS_BUNDLE_ID)
+// Uika keeps its own version line (uika-app-version.json) so upstream bumps to app.json never move it.
+const UIKA_VERSION = UIKA_BUILD ? require('./uika-app-version.json').expo : null
+const UIKA_ICON_BACKGROUND = '#FFFDF7'
+const NOTIFICATION_ICON = UIKA_BUILD
+  ? './assets/uika/notification-icon.png'
+  : './assets/notification-icon.png'
+
+function uikaSplashPlugin(plugin) {
+  if (!UIKA_BUILD || !Array.isArray(plugin) || plugin[0] !== 'expo-splash-screen') {
+    return plugin
+  }
+  return ['expo-splash-screen', { ...plugin[1], image: './assets/uika/splash-icon.png' }]
+}
 
 module.exports = ({ config }) => ({
   ...config,
   name: UIKA_APP_NAME || config.name,
-  android: UIKA_ANDROID_PACKAGE
-    ? { ...config.android, package: UIKA_ANDROID_PACKAGE, googleServicesFile: undefined }
-    : config.android,
+  ...(UIKA_BUILD
+    ? {
+        version: UIKA_VERSION.version,
+        icon: './assets/uika/icon.png',
+        splash: { ...config.splash, image: './assets/uika/splash-icon.png' },
+        web: { ...config.web, favicon: './assets/uika/favicon.png' }
+      }
+    : {}),
+  android: {
+    ...config.android,
+    ...(UIKA_ANDROID_PACKAGE
+      ? { package: UIKA_ANDROID_PACKAGE, googleServicesFile: undefined }
+      : {}),
+    ...(UIKA_BUILD
+      ? {
+          versionCode: UIKA_VERSION.android.versionCode,
+          adaptiveIcon: {
+            ...config.android?.adaptiveIcon,
+            foregroundImage: './assets/uika/adaptive-icon.png',
+            backgroundColor: UIKA_ICON_BACKGROUND
+          }
+        }
+      : {})
+  },
   // `expo run` installs a dev-client build cached for the current native fingerprint instead of
   // rebuilding; scripts/native-client.mjs populates the cache.
   buildCacheProvider: { plugin: './scripts/native-build-cache.cjs' },
@@ -21,6 +56,9 @@ module.exports = ({ config }) => ({
     ...config.ios,
     ...(UIKA_IOS_BUNDLE_ID
       ? { bundleIdentifier: UIKA_IOS_BUNDLE_ID, googleServicesFile: undefined }
+      : {}),
+    ...(UIKA_BUILD
+      ? { buildNumber: String(UIKA_VERSION.android.versionCode), icon: './assets/uika/icon.png' }
       : {}),
     entitlements: { ...config.ios?.entitlements, 'aps-environment': APS_ENVIRONMENT }
   },
@@ -31,9 +69,9 @@ module.exports = ({ config }) => ({
           {
             enableBackgroundRemoteNotifications: true,
             mode: APS_ENVIRONMENT,
-            icon: './assets/notification-icon.png'
+            icon: NOTIFICATION_ICON
           }
         ]
-      : plugin
+      : uikaSplashPlugin(plugin)
   )
 })

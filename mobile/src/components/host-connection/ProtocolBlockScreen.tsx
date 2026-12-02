@@ -11,6 +11,8 @@ import type { CompatVerdict } from '../../transport/connection/protocol-compat'
 import type { MobileWebBundleCompatVerdict } from '../../transport/web-bundle/mobile-web-bundle-compat'
 import type { PageRouteRefusalVerdict } from '../../mobile-web-shell/routing/page-route-policy'
 import { HostUpdateNotice } from '../../host-update-notice/HostUpdateNotice'
+import { isUikaMobileBuild } from '../../uika/app-update/uika-download-update-source'
+import { UIKA_MOBILE_DOWNLOAD_PAGE_URL } from '../../../../src/shared/uika/uika-mobile-download'
 
 const RELEASES_URL = 'https://github.com/stablyai/orca/releases'
 const IOS_APP_STORE_URL = 'itms-apps://apps.apple.com/app/orca-ide/id6766130217'
@@ -53,6 +55,13 @@ function mobileUpdateChannel(): 'app-store' | 'google-play' | 'github-releases' 
 }
 
 function mobileUpdateChannelTarget(t: Translate): { label: string; url: string } {
+  // Uika fork: Uika installs update from the RainS3 download page, not Orca's stores.
+  if (isUikaMobileBuild) {
+    return {
+      label: t('uika.download.openPage', 'Open download page'),
+      url: UIKA_MOBILE_DOWNLOAD_PAGE_URL
+    }
+  }
   switch (mobileUpdateChannel()) {
     case 'app-store':
       return {

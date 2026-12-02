@@ -8426,6 +8426,9 @@
       "callTokens": "輸入 {{input}} · 輸出 {{output}} · 命中 {{hit}}",
       "failed": "失敗",
       "noCalls": "還沒有呼叫記錄"
+    },
+    "download": {
+      "openPage": "打開下載頁"
     }
   }
 }

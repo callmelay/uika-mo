@@ -61,6 +61,8 @@ jobs:
       - name: Resolve version
         id: release
         env:
+          # Uika's own version line; app.json keeps upstream Orca's numbers.
+          MOBILE_APP_CONFIG_PATH: uika-app-version.json
           MOBILE_ANDROID_PUBLISH_RELEASE: ${{ github.event.inputs.publish }}
         run: node scripts/prepare-android-release.mjs
 
