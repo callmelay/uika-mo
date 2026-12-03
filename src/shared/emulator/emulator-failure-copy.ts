@@ -26,7 +26,13 @@ export const EMULATOR_FAILURE_COPY = {
   avdBootTimeout: 'AVD "{{avdName}}" did not finish booting in time.',
   avdExitedBeforeBoot: 'AVD "{{avdName}}" stopped before it finished booting: {{detail}}',
   scrcpyDownloadFailed: 'Could not download scrcpy server: {{detail}}',
-  scrcpyServerInvalid: 'Downloaded scrcpy server was invalid or truncated.'
+  scrcpyServerInvalid: 'Downloaded scrcpy server was invalid or truncated.',
+  platformToolsDownloadFailed: 'Could not install Android platform-tools: {{detail}}',
+  platformToolsUnsupportedHost:
+    'Android platform-tools cannot be installed automatically on this computer. Install adb with your package manager.',
+  androidWirelessAddressInvalid: 'Enter the address as IP:port, for example 192.168.1.23:37123.',
+  androidPairFailed: 'Could not pair with the phone: {{detail}}',
+  androidConnectFailed: 'Could not connect to {{address}}: {{detail}}'
 } as const
 
 export type EmulatorFailureCode = keyof typeof EMULATOR_FAILURE_COPY
@@ -58,10 +64,17 @@ const COPY_CODES_BY_ERROR_CODE: Readonly<Record<string, readonly EmulatorFailure
     'avdBootTimeout',
     'avdExitedBeforeBoot',
     'scrcpyDownloadFailed',
-    'scrcpyServerInvalid'
+    'scrcpyServerInvalid',
+    'platformToolsDownloadFailed'
   ],
   emulator_input_blocked: ['deviceHubInputBlocked'],
-  emulator_error: ['androidSdkMissing']
+  emulator_error: [
+    'androidSdkMissing',
+    'platformToolsUnsupportedHost',
+    'androidWirelessAddressInvalid',
+    'androidPairFailed',
+    'androidConnectFailed'
+  ]
 }
 
 const SLOT_PATTERN = /\{\{(\w+)\}\}/g

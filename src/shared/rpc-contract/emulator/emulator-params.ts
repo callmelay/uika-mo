@@ -191,6 +191,28 @@ export const EmulatorAvailabilityParams = lazyZodSchema(() =>
   z.object({ worktree: z.string().optional() }).partial()
 )
 
+export const EmulatorInstallPlatformToolsParams = lazyZodSchema(() =>
+  z.object({ worktree: z.string().optional() }).partial()
+)
+
+const AndroidWirelessAddress = lazyZodSchema(() => z.string().trim().min(3).max(64))
+
+export const EmulatorAndroidPairParams = lazyZodSchema(() =>
+  z.object({ address: AndroidWirelessAddress, code: z.string().regex(/^\d{6}$/) })
+)
+
+export const EmulatorAndroidConnectParams = lazyZodSchema(() =>
+  z.object({ address: AndroidWirelessAddress })
+)
+
+export const EmulatorAndroidQrPairingParams = lazyZodSchema(() =>
+  z.object({ sessionId: z.string().regex(/^[0-9a-f]{16}$/) })
+)
+
+export const EmulatorAndroidScreenshotParams = lazyZodSchema(() =>
+  z.object({ device: z.string().min(1).max(256) })
+)
+
 export const EmulatorListSimulatorsParams = lazyZodSchema(() =>
   z.object({ worktree: z.string().optional() }).partial()
 )
