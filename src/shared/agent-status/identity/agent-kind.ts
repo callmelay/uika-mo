@@ -11,6 +11,7 @@ const TUI_AGENT_KIND_BY_AGENT = {
   codebuddy: 'codebuddy',
   openclaude: 'openclaude',
   codex: 'codex',
+  gemini: 'gemini',
   autohand: 'autohand',
   opencode: 'opencode',
   opencode2: 'opencode2',
@@ -49,6 +50,7 @@ const TUI_AGENT_KIND_BY_AGENT = {
   muse: 'muse',
   zcode: 'zcode',
   dsh: 'dsh',
+  reasonix: 'reasonix',
   jcode: 'jcode'
 } satisfies Record<TuiAgent, ConcreteAgentKind>
 

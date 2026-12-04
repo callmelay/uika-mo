@@ -100,7 +100,8 @@ export function classifyAgentModels(
   agent: string,
   models: readonly ListedModel[]
 ): AgentModelClasses {
-  if ((agent !== 'claude' && agent !== 'codex') || models.length === 0) {
+  // Uika fork: Codex lists every GPT model the uika gateway offers; older versions aren't folded.
+  if (agent !== 'claude' || models.length === 0) {
     return NONE
   }
   const byAgent = classified.get(models) ?? new Map<string, AgentModelClasses>()

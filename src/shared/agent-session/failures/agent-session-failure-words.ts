@@ -25,6 +25,7 @@ import { agent, attachmentProblemSentence } from './agent-session-attachment-fai
 import { joinSentences } from '../../text/sentence-joining'
 import { modelUnavailableSentence } from './agent-session-model-failure-words'
 import { quotingPersonDetail } from './agent-session-failure-quoted-detail'
+import { classifyUikaGatewayError } from '../../uika/uika-gateway-errors'
 import { requestTimeoutSeconds } from './agent-session-request-timeout'
 import { namingAgent, SETUP_REFUSAL_SENTENCES } from './agent-session-setup-refusal-words'
 import {
@@ -165,6 +166,8 @@ const FAILURE_SENTENCES = {
     joinSentences([say('providerStartFailed', agent(say, context)), ...startRetry(say, context)]),
   savedConversationMissing: (context, _fact, _surface, say) =>
     joinSentences([say('savedConversationMissing', agent(say, context)), say('startNewChat')]),
+  claudeBackgroundSessionOwned: (context, _fact, _surface, say) =>
+    joinSentences([say('claudeBackgroundSessionOwned'), ...startRetry(say, context)]),
   startFailed: couldNot('couldNotStart'),
   notSignedIn: (context, fact, surface, say) => notSignedInSentence(context, fact, say, surface),
   cliMissing: (context, _fact, _surface, say) => cliMissingSentence(context, say),
@@ -272,6 +275,7 @@ const FAILURE_SENTENCES = {
     }),
   previousExitUnverifiable: namingAgent('previousExitUnverifiable'),
   sessionNotRestored: namingAgent('sessionNotRestored'),
+  sessionRestoredWithHistory: namingAgent('sessionRestoredWithHistory'),
   sessionBackendChanged: (_context, _fact, _surface, say) => say('sessionBackendChanged')
 } satisfies Record<AgentSessionFailureKind, Sentence>
 
@@ -283,6 +287,11 @@ export function agentSessionFailureSentence(
   /** Desktop and phone pass their translations; the host keeps English. */
   say: AgentSessionFailureSay = sayAgentSessionFailureEnglish
 ): string {
+  // Uika fork: a uika gateway refusal reads as what the user can do about it, on every surface.
+  const gateway = classifyUikaGatewayError(fact.detail?.text, fact.retry?.cause)
+  if (gateway) {
+    return gateway.message
+  }
   const sentence: Sentence = FAILURE_SENTENCES[fact.kind]
   return sentence(context, fact, surface, say)
 }

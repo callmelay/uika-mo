@@ -134,7 +134,16 @@ const NATIVE_CHAT_AGENT_PROFILES: Record<NativeChatAgent, NativeChatAgentProfile
   codebuddy: {
     skillPrefix: '/',
     skillSourceOwner: 'codebuddy'
-  }
+  },
+  // DSH's ACP has no slash protocol, but its own pre-step expands a `/name` from the message text.
+  dsh: {
+    skillPrefix: '/',
+    skillSourceOwner: 'dsh',
+    keepsScannedSkills: true,
+    expandsSlashCommandsFromText: true
+  },
+  // Uika fork: Gemini CLI reports its own commands over ACP; no skill scan for it yet.
+  gemini: null
 }
 
 /** Whether `skill` under `source` reaches `profile`'s agent: shared roots unless the profile sets

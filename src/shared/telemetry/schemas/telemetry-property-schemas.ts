@@ -42,6 +42,7 @@ export const AGENT_KIND_VALUES = [
   'kimi',
   'mistral-vibe',
   'qwen-code',
+  'gemini',
   'rovo',
   'hermes',
   'openclaw',
@@ -53,6 +54,7 @@ export const AGENT_KIND_VALUES = [
   'trae',
   'muse',
   'dsh',
+  'reasonix',
   'zcode',
   'other'
 ] as const

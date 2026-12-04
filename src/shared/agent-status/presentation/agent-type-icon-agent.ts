@@ -8,6 +8,7 @@ const ICONABLE_AGENT_TYPES: Record<TerminalAgent, true> = {
   codebuddy: true,
   openclaude: true,
   codex: true,
+  gemini: true,
   autohand: true,
   opencode: true,
   opencode2: true,
@@ -47,6 +48,7 @@ const ICONABLE_AGENT_TYPES: Record<TerminalAgent, true> = {
   zcode: true,
   dsh: true,
   dsb: true,
+  reasonix: true,
   jcode: true
 }
 

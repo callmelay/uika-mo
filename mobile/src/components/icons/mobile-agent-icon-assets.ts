@@ -5,6 +5,7 @@ import type { TuiAgent } from '../../../../src/shared/agent-launch/catalog/tui-a
 // Keep literal require paths: Metro cannot resolve dynamic agent-id asset paths.
 export const MOBILE_AGENT_ICON_ASSETS: Partial<Record<TuiAgent, ImageSourcePropType>> = {
   openclaude: require('../../../../src/shared/agent-icons/openclaude.png'),
+  gemini: require('../../../../src/shared/agent-icons/gemini.png'),
   grok: require('../../../../src/shared/agent-icons/grok.png'),
   copilot: require('../../../../src/shared/agent-icons/copilot.png'),
   opencode: require('../../../../src/shared/agent-icons/opencode.png'),
@@ -39,6 +40,7 @@ export const MOBILE_AGENT_ICON_ASSETS: Partial<Record<TuiAgent, ImageSourcePropT
   devin: require('../../../../src/shared/agent-icons/devin.png'),
   muse: require('../../../../src/shared/agent-icons/muse.png'),
   dsh: require('../../../../src/shared/agent-icons/dsh.png'),
+  reasonix: require('../../../../src/shared/agent-icons/reasonix.png'),
   zcode: require('../../../../src/shared/agent-icons/zcode.png'),
   openclaw: require('../../../../src/shared/agent-icons/openclaw.png'),
   jcode: require('../../../../src/shared/agent-icons/jcode.png')
