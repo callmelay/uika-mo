@@ -27,6 +27,14 @@ export type UikaWhatsNew = {
 
 export const UIKA_RELEASE_NOTES: readonly UikaReleaseNote[] = [
   {
+    version: '1.5.18',
+    date: '2026-12-05',
+    improved: [
+      '侧边栏「自定义你的卡片」提示和卡片显示选项改为中文',
+      '抖音集成的说明更新：复盘作品数据、读评论、提取口播文案、管理 AI 分身'
+    ]
+  },
+  {
     version: '1.5.17',
     date: '2026-12-05',
     improved: [

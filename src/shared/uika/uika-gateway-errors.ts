@@ -98,3 +98,13 @@ export function classifyUikaGatewayError(
   const rule = RULES.find((candidate) => candidate.pattern.test(text))
   return rule ? { kind: rule.kind, message: rule.message, action: rule.action ?? null } : null
 }
+
+/** A chat failure row's gateway refusal; an Orca stop row keeps its own words. */
+export function classifyUikaGatewayFailure(
+  failure: { detail?: { text?: string }; retry?: { cause?: string } } | null | undefined,
+  orcaStopped: boolean
+): UikaGatewayError | null {
+  return failure && !orcaStopped
+    ? classifyUikaGatewayError(failure.detail?.text, failure.retry?.cause)
+    : null
+}

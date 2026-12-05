@@ -19,6 +19,7 @@ import type { SessionOptionValue } from '../../native-chat/input/native-chat-ses
 import { resolveAgentLaunchCommand } from './tui-agent-launch-command'
 import { argvPromptSeparator } from './argv-prompt-separator'
 import { appliedSessionOptionProps, buildFlagPromptStartupPlan } from './flag-prompt-startup'
+import { withUikaClaudeSettingsArgs } from '../../uika/uika-claude-settings-flag'
 
 export type AgentStartupPlan = {
   agent: TuiAgent
@@ -34,7 +35,7 @@ export type AgentStartupPlan = {
   sessionOptions?: Record<string, SessionOptionValue>
 }
 
-export function buildAgentStartupPlan(args: {
+export function buildAgentStartupPlan(rawArgs: {
   agent: TuiAgent
   prompt: string
   cmdOverrides: Partial<Record<TuiAgent, string>>
@@ -50,6 +51,7 @@ export function buildAgentStartupPlan(args: {
   /** Orca types into this launch after start, so a startup update prompt would take that input. */
   suppressStartupUpdatePrompt?: boolean
 }): AgentStartupPlan | null {
+  const args = withUikaClaudeSettingsArgs(rawArgs)
   const { agent, prompt, cmdOverrides, platform, allowEmptyPromptLaunch = false } = args
   const shell = resolveStartupShell(platform, args.shell)
   const trimmedPrompt = prompt.trim()
@@ -214,7 +216,7 @@ export type AgentDraftLaunchPlan = {
   sessionOptions?: Record<string, SessionOptionValue>
 }
 
-export function buildAgentDraftLaunchPlan(args: {
+export function buildAgentDraftLaunchPlan(rawArgs: {
   agent: TuiAgent
   draft: string
   cmdOverrides: Partial<Record<TuiAgent, string>>
@@ -226,6 +228,7 @@ export function buildAgentDraftLaunchPlan(args: {
   sessionOptionsOverrideAgentArgs?: boolean
   isRemote?: boolean
 }): AgentDraftLaunchPlan | null {
+  const args = withUikaClaudeSettingsArgs(rawArgs)
   const { agent, draft, cmdOverrides, platform } = args
   const shell = resolveStartupShell(platform, args.shell)
   const config = TUI_AGENT_CONFIG[agent]

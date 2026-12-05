@@ -4,7 +4,6 @@ export type TuiAgent =
   | 'codebuddy'
   | 'openclaude'
   | 'codex'
-  | 'gemini' // Uika fork: Gemini CLI, installed by Uika and signed in to the uika gateway
   | 'autohand'
   | 'opencode'
   | 'opencode2' // OpenCode 2 beta
@@ -13,6 +12,7 @@ export type TuiAgent =
   | 'omp' // OMP (omp.sh)
   | 'qoder'
   | 'qoder-cn' // Qoder CLI China
+  | 'gemini'
   | 'antigravity'
   | 'aider'
   | 'goose'
